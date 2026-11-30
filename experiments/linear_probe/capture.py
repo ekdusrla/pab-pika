@@ -11,18 +11,48 @@ import time
 from .common import FEATURE, digest, parse_steps
 
 
+NUMBERED_STEP = re.compile(r'(?m)^\s*(\d+)\.\s+(.+?)(?=^\s*\d+\.\s+|\Z)', re.DOTALL)
+EMPTY_NUMBERED_STEP = re.compile(r'(?m)^[ \t]*\d+\.[ \t]*\r?$')
+STEP_HEADING = re.compile(r'(?mi)^[ \t]*(?:\#{1,6}[ \t]+|\*\*)?Step[ \t]+\d+\b')
+MARKDOWN_STEP = re.compile(
+    r'[ \t]*## Step ([1-5]):[ \t]+(\S[^\r\n]*\r?\nHint:[ \t]+\S[^\r\n]*)'
+    r'[ \t]*(?:\r?\n[ \t]*)*(?=\Z|[ \t]*## Step )'
+)
+
+
+def step_spans(text):
+    """Return canonical steps and their body offsets in the original response."""
+    numbered = list(NUMBERED_STEP.finditer(text))
+    if not numbered and STEP_HEADING.search(text):
+        # Only the observed Markdown format is accepted. Consume the entire
+        # response as complete question/Hint pairs before accepting any spans.
+        matches = list(MARKDOWN_STEP.finditer(text))
+        if (not 2 <= len(matches) <= 5
+                or ''.join(m[0] for m in matches) != text.lstrip('\r\n')):
+            raise ValueError('Invalid Markdown subquestions: require 2-5 complete question/Hint pairs')
+        steps = [f'{i}. {m[2].strip()}' for i, m in enumerate(matches, 1)]
+    else:
+        steps = parse_steps(text)
+        matches = numbered
+        # A preamble before the legacy list remains outside the captured spans.
+        if STEP_HEADING.search(text, numbered[0].start()):
+            raise ValueError('Subquestions use mixed numbering formats')
+        if EMPTY_NUMBERED_STEP.search(text):
+            raise ValueError('Numbered subquestions must have a question body')
+    if [int(m[1]) for m in matches] != list(range(1, len(steps) + 1)):
+        raise ValueError('Numbered subquestions must be consecutive starting at 1')
+    return steps, [(m.start(2), len(text[:m.end(2)].rstrip())) for m in matches]
+
+
 def step_positions(text, prefixes):
     """Map step spans to the last wholly contained, processed token.
 
     Prefixes are exact decode(ids[:t+1]), including tokenizer boundary effects.
     Reject unstable text offsets rather than silently assigning another step.
     """
-    steps = parse_steps(text)
-    matches = list(re.finditer(r'(?m)^\s*\d+\.\s+(.+?)(?=^\s*\d+\.\s+|\Z)', text, re.DOTALL))
+    steps, spans = step_spans(text)
     positions = []
-    for match in matches:
-        start = match.start(1)
-        end = len(text[:match.end()].rstrip())
+    for start, end in spans:
         candidates = [i for i, prefix in enumerate(prefixes)
                       if start < len(prefix) <= end and text.startswith(prefix)]
         if not candidates:

@@ -1,0 +1,10 @@
+{
+  "snapshot": "/data/dada0228/huggingface/hub/models--casperhansen--llama-3.3-70b-instruct-awq/snapshots/64d255621f40b42adaf6d1f32a47e1d4534c0f14",
+  "vllm_version": "0.6.6.post1",
+  "tensor_parallel_size": 8,
+  "context": 2048,
+  "gpu_memory_utilization": 0.8,
+  "minimum_free_gib": 10,
+  "capture_reserved_limit_gib": 10,
+  "baseline_journal": "7fcfe190db1e2f66884ce7dbcfa4a7b1b10eb62655e4b02e41439091d38b88bb/training/01/capture/096b3a1e547139dc48d9ff6c623bbe3ec6c0824e2920fc7a4eced285ec963307.json"
+}

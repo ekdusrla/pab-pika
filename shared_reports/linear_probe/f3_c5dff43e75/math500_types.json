@@ -1,0 +1,3002 @@
+[
+  {
+    "dataset_index": 0,
+    "subject": "Precalculus",
+    "level": 2,
+    "problem_hash": "00740762262a6b05e050c904296f4b40bdca19cd815e6e5986eea3c7655bcfa4"
+  },
+  {
+    "dataset_index": 1,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "93b14ff8c332334ca2be3cd180359459d4a80fb81021b04406b2c6b043dbabc1"
+  },
+  {
+    "dataset_index": 2,
+    "subject": "Algebra",
+    "level": 3,
+    "problem_hash": "4ee2cb9b832c434650fc74742f1360f3a7d966dce626cb78ba5f1d5cc03753fe"
+  },
+  {
+    "dataset_index": 3,
+    "subject": "Number Theory",
+    "level": 3,
+    "problem_hash": "f664db9abeec731ef1596d6825958a282776429bd9b170aa690d1cb049a48609"
+  },
+  {
+    "dataset_index": 4,
+    "subject": "Algebra",
+    "level": 2,
+    "problem_hash": "24b9c0cff02056af5b9dcd8077f2d5b9f760fedd44807fb9059feae8526a55dc"
+  },
+  {
+    "dataset_index": 5,
+    "subject": "Prealgebra",
+    "level": 2,
+    "problem_hash": "68402f257a2183acb079e0430ac21df63ea2d93bc0e4e0f664a807c61ffd581a"
+  },
+  {
+    "dataset_index": 6,
+    "subject": "Number Theory",
+    "level": 3,
+    "problem_hash": "4b4f0e3fc702d28f11a53714a1c4345b9f4bf21f8db903c0d86d2cdf846ddb2a"
+  },
+  {
+    "dataset_index": 7,
+    "subject": "Precalculus",
+    "level": 4,
+    "problem_hash": "7c2f3a20114a0509630789041dddadb8ba2d74ddaa06f16b561553ed4367d268"
+  },
+  {
+    "dataset_index": 8,
+    "subject": "Algebra",
+    "level": 3,
+    "problem_hash": "a3fc6ee3c708309b6f6acf65ab61179cd744503d65ff609c3f3681d718b5fc6a"
+  },
+  {
+    "dataset_index": 9,
+    "subject": "Prealgebra",
+    "level": 5,
+    "problem_hash": "a034da6007379645dacf1065bba531a4cb43a6b8957dfd20fcda0e8b39615c2f"
+  },
+  {
+    "dataset_index": 10,
+    "subject": "Number Theory",
+    "level": 3,
+    "problem_hash": "cb8d72a94d61f4fa02b25dc0b7bf7aec851552647e6524ac1c45292878ea1c2c"
+  },
+  {
+    "dataset_index": 11,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "3172eefe682375982cf36c6611fe7aca935e5e883df1cf10059425d7a4e9536d"
+  },
+  {
+    "dataset_index": 12,
+    "subject": "Number Theory",
+    "level": 5,
+    "problem_hash": "8e8707385fbd7d63e223072cc0242e9f83422531d422f3465d8bc243d0e4b686"
+  },
+  {
+    "dataset_index": 13,
+    "subject": "Geometry",
+    "level": 2,
+    "problem_hash": "d47ebf3aaad2bd0c5e8900154de5ccbec5e819a53271c146f78fd86825785eb1"
+  },
+  {
+    "dataset_index": 14,
+    "subject": "Precalculus",
+    "level": 1,
+    "problem_hash": "1037c81989959f28bfd64fe5d70ddb525ce0dc64deae4a2e37c2fa692f3d7fb5"
+  },
+  {
+    "dataset_index": 15,
+    "subject": "Precalculus",
+    "level": 5,
+    "problem_hash": "775b410d9ed36b36ce4486d72b73963b088e276c337e0ef2e8a0f48c9adf5e3b"
+  },
+  {
+    "dataset_index": 16,
+    "subject": "Intermediate Algebra",
+    "level": 1,
+    "problem_hash": "558527a56f6fdbe6b014b8ee110f517cb4b724405bf5b836b75372e1b878e9cb"
+  },
+  {
+    "dataset_index": 17,
+    "subject": "Precalculus",
+    "level": 4,
+    "problem_hash": "9e1b3301f66ac00561b57872ee6750fcd0e40dbb4cca3ba9d774103437771c91"
+  },
+  {
+    "dataset_index": 18,
+    "subject": "Geometry",
+    "level": 1,
+    "problem_hash": "3edf4ef7c357a050974479ef6e7fc814aa055cf0e55616eae9fe708bd4c0583c"
+  },
+  {
+    "dataset_index": 19,
+    "subject": "Intermediate Algebra",
+    "level": 3,
+    "problem_hash": "d16589e8c4ff1fea6d9288a48c6975473679a1567c0bb754992f46172b45da0d"
+  },
+  {
+    "dataset_index": 20,
+    "subject": "Algebra",
+    "level": 3,
+    "problem_hash": "5df144a8be1fe9104709d0d06fb33ac042867b230adce16d82f57386fa70e5e5"
+  },
+  {
+    "dataset_index": 21,
+    "subject": "Intermediate Algebra",
+    "level": 3,
+    "problem_hash": "20be30be8b2e44ebc2b44741ea7eb18a205cbfc05cb41b8f85c3d09b68f248fc"
+  },
+  {
+    "dataset_index": 22,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "895ca3b1b86fa69584d29cf8723250d199f2af776874a647ea29466a0a08e162"
+  },
+  {
+    "dataset_index": 23,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "d0b857e46f537133b17f1fe0828c99ac49dc160f12c377e757fa5209fc7214db"
+  },
+  {
+    "dataset_index": 24,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "39db58c96aded8b986da3f3b4e987a973611d9b1d8baf2af9791d606bd504696"
+  },
+  {
+    "dataset_index": 25,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "037befe9e123d92eb6ae643ed644d847b8c18280f23db7420a1ee39d69a74949"
+  },
+  {
+    "dataset_index": 26,
+    "subject": "Counting & Probability",
+    "level": 5,
+    "problem_hash": "08c201ca7aaca5e79a0cf84e56d260e03ebad2bd32a26f3e0972f4982e3ed3c2"
+  },
+  {
+    "dataset_index": 27,
+    "subject": "Prealgebra",
+    "level": 2,
+    "problem_hash": "f92c39a22a3b4f20c3b0da387f793e0481fa09fb3ed8dcd8ccc8020f1583d7f3"
+  },
+  {
+    "dataset_index": 28,
+    "subject": "Precalculus",
+    "level": 2,
+    "problem_hash": "2e13f865ffb14871175866e5a516f8006881ba582da537b9524c0a7b8f910402"
+  },
+  {
+    "dataset_index": 29,
+    "subject": "Counting & Probability",
+    "level": 2,
+    "problem_hash": "31ca52b953833f86243f672ef376ac7c80c1afd33f14ae7ddb44507d01b1ebe9"
+  },
+  {
+    "dataset_index": 30,
+    "subject": "Number Theory",
+    "level": 3,
+    "problem_hash": "ba4baca99f786d0298e83091138b001c4bd73395a32d68c9ffd365a504e85f51"
+  },
+  {
+    "dataset_index": 31,
+    "subject": "Prealgebra",
+    "level": 4,
+    "problem_hash": "b999c667c0704d091b29a4a7f715de2669df9dea8696f0f1f7f570e646e539c7"
+  },
+  {
+    "dataset_index": 32,
+    "subject": "Counting & Probability",
+    "level": 4,
+    "problem_hash": "5db1699f175ecea88411c3587e607bfc5aa426a9c7475ec000f9fb48b1eb17c6"
+  },
+  {
+    "dataset_index": 33,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "63e7fa1adaa9a08c49e628c14f32c822756278534deca80939c4cf71ef9875fa"
+  },
+  {
+    "dataset_index": 34,
+    "subject": "Counting & Probability",
+    "level": 4,
+    "problem_hash": "fd013fb62f60a8463cabf097b5721d08d201303c0c7441e4f641c1d04245df81"
+  },
+  {
+    "dataset_index": 35,
+    "subject": "Number Theory",
+    "level": 2,
+    "problem_hash": "03b83c4a539fe02c0ac19198a48a84d07467a14b1635c38b7777d1efa284e37a"
+  },
+  {
+    "dataset_index": 36,
+    "subject": "Intermediate Algebra",
+    "level": 2,
+    "problem_hash": "ec7af519766a0f83942da3cfcb72f12264a55533f233739dcdc676adb320f1f5"
+  },
+  {
+    "dataset_index": 37,
+    "subject": "Geometry",
+    "level": 3,
+    "problem_hash": "6369d1731c6155cfd66f9d793e5b7000e3cf864fcccc3b8ad624af87141373f0"
+  },
+  {
+    "dataset_index": 38,
+    "subject": "Algebra",
+    "level": 1,
+    "problem_hash": "ada3449d6c1b4f7841c5f85ed67d655fcebc84acba87a037c8aa9ba5690a4826"
+  },
+  {
+    "dataset_index": 39,
+    "subject": "Number Theory",
+    "level": 3,
+    "problem_hash": "39aaa57c8eefc75d981b9b7e20a74f7c1c141a51968f49086573ed45cde29174"
+  },
+  {
+    "dataset_index": 40,
+    "subject": "Prealgebra",
+    "level": 2,
+    "problem_hash": "bc3deeadeacc6771b92afb79d8bd3e179a9bf25f94036f4bc1388511ca765bb8"
+  },
+  {
+    "dataset_index": 41,
+    "subject": "Geometry",
+    "level": 4,
+    "problem_hash": "8ead932ac9cbfd849020f29b38db752a254a5c3b25caa3b63396783e07ec9bb6"
+  },
+  {
+    "dataset_index": 42,
+    "subject": "Algebra",
+    "level": 2,
+    "problem_hash": "db4332188637fc32d78ffde5d3e4297c90bfd0064ff2cd298c0cb752988b9275"
+  },
+  {
+    "dataset_index": 43,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "cc032c6494849e3e9ebeb6be654769db351d9626285612e39815494a99da7e4c"
+  },
+  {
+    "dataset_index": 44,
+    "subject": "Prealgebra",
+    "level": 5,
+    "problem_hash": "7011c1d818cc6055e2b07a2f9ad11ca849ce1b9db2cb6c0e064c4a79eff7ef49"
+  },
+  {
+    "dataset_index": 45,
+    "subject": "Geometry",
+    "level": 3,
+    "problem_hash": "bf29a9db03a20e7ebec0ee41a96521385780e2ea90611172b8fd96daf8890bac"
+  },
+  {
+    "dataset_index": 46,
+    "subject": "Precalculus",
+    "level": 2,
+    "problem_hash": "a1cf23669ffd0072fe77946f75580d71ff2922996d5f00a3027dc7c17589e5fd"
+  },
+  {
+    "dataset_index": 47,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "a920a7f528119a3a04ad4b8b4a906b11048a621e1d157a2fede66bab1d308c5a"
+  },
+  {
+    "dataset_index": 48,
+    "subject": "Algebra",
+    "level": 2,
+    "problem_hash": "c0cb53c31d77e73bf0bb8aa5507a61a507c5ab821256f560171fd7591bab7412"
+  },
+  {
+    "dataset_index": 49,
+    "subject": "Prealgebra",
+    "level": 4,
+    "problem_hash": "0d1d140635d15212ae757378da2e29e03a2e82f459bb1e0edf9320a0c801d2d6"
+  },
+  {
+    "dataset_index": 50,
+    "subject": "Number Theory",
+    "level": 5,
+    "problem_hash": "fb705c66338f01b7b53eb19b78eeb0e79eddc93b13b57a8f18bb0dad8a912669"
+  },
+  {
+    "dataset_index": 51,
+    "subject": "Intermediate Algebra",
+    "level": 2,
+    "problem_hash": "e9c4677a56ce62f2189581992f86acc6a9e150c3af7626fd0d7a22a6b01a2e42"
+  },
+  {
+    "dataset_index": 52,
+    "subject": "Prealgebra",
+    "level": 5,
+    "problem_hash": "d8fcd8562da60cb39582a656002c1f2730db92037cd1a586806e2e5a20ff2845"
+  },
+  {
+    "dataset_index": 53,
+    "subject": "Precalculus",
+    "level": 2,
+    "problem_hash": "fad0adc0c930fd2a6e912c70a8a3a05a042f73bf5ed0ff6d029c5132bd74960f"
+  },
+  {
+    "dataset_index": 54,
+    "subject": "Prealgebra",
+    "level": 2,
+    "problem_hash": "fb6af3d6783290a00aa107c5fd1555460252ea3c8708c1552f978722fdddf453"
+  },
+  {
+    "dataset_index": 55,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "71661e33fa8b1fb75eda7ab5331e50e53ce16033fe0acef4de7e5e420170af48"
+  },
+  {
+    "dataset_index": 56,
+    "subject": "Algebra",
+    "level": 3,
+    "problem_hash": "ec1586213a3b0c1b660df13526507e7171a3246b030c8f535777fd90cd912b55"
+  },
+  {
+    "dataset_index": 57,
+    "subject": "Intermediate Algebra",
+    "level": 2,
+    "problem_hash": "94b87fffd366628441cf68e01fc7cf3a9e0940cac19973f8090bc7714d2a5330"
+  },
+  {
+    "dataset_index": 58,
+    "subject": "Algebra",
+    "level": 1,
+    "problem_hash": "11c8c9aa6cc938276f9e6d677477b58eb4c9e93d5fd78571a5bd24bf2ec2c687"
+  },
+  {
+    "dataset_index": 59,
+    "subject": "Prealgebra",
+    "level": 2,
+    "problem_hash": "d5a8f40d5522fb5b1d316f05ac11477c0df23b3baba4fa0d4e5575a5002fc4db"
+  },
+  {
+    "dataset_index": 60,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "bcb379d7fe8cb44ba48e1c8b9bc4cb34660146b056b96cda0be995443460f563"
+  },
+  {
+    "dataset_index": 61,
+    "subject": "Intermediate Algebra",
+    "level": 3,
+    "problem_hash": "bab71b58ef19ecb4bdbda72256733263f80fc9d1d1ae52f21db2c17ebf91419d"
+  },
+  {
+    "dataset_index": 62,
+    "subject": "Precalculus",
+    "level": 5,
+    "problem_hash": "bbc681f9f84a4f61d821fbdfe1ec2678a1886170e0b7506387d3e0bff1b59a5a"
+  },
+  {
+    "dataset_index": 63,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "498d445a9b8fac8d080b724469755dd8c93506cbffc97df0dac8cc2539e08b69"
+  },
+  {
+    "dataset_index": 64,
+    "subject": "Precalculus",
+    "level": 4,
+    "problem_hash": "cf704f586eaec4f50fcf6056a2514633bae60ddd04b5022cd17f6cce9e5fddc7"
+  },
+  {
+    "dataset_index": 65,
+    "subject": "Prealgebra",
+    "level": 1,
+    "problem_hash": "3c3175a680299457965b3f00e249bc0c624274db26e32877f4df1603dc55976a"
+  },
+  {
+    "dataset_index": 66,
+    "subject": "Algebra",
+    "level": 3,
+    "problem_hash": "a319b51ecb2e8078b88628294ff761d2796cb73208fd59e9297a8074ee372982"
+  },
+  {
+    "dataset_index": 67,
+    "subject": "Prealgebra",
+    "level": 4,
+    "problem_hash": "fa72648986baf8b355cd9fa0226e20de9a48d2bc3f14bf231671381baf4fcaab"
+  },
+  {
+    "dataset_index": 68,
+    "subject": "Precalculus",
+    "level": 4,
+    "problem_hash": "8fb66e3a0b19aae0b01c4400335d532e3e9f7b0393f30215a6b697c4191a6050"
+  },
+  {
+    "dataset_index": 69,
+    "subject": "Intermediate Algebra",
+    "level": 4,
+    "problem_hash": "6c8f0a0a87b7ce9e483658bcb71503c477ed5e0458a18912fab5e5d9c412fa4b"
+  },
+  {
+    "dataset_index": 70,
+    "subject": "Number Theory",
+    "level": 2,
+    "problem_hash": "716476055d72735fe835c30efa412de1d069f35b5ba6ca1d8b09e3eb40562bfe"
+  },
+  {
+    "dataset_index": 71,
+    "subject": "Number Theory",
+    "level": 4,
+    "problem_hash": "b189c28357bc482cf51322161c5d6e2e07d5fa93b25eeac71f6b6672aea08b91"
+  },
+  {
+    "dataset_index": 72,
+    "subject": "Geometry",
+    "level": 2,
+    "problem_hash": "0f4bb907b806cd92d65f047306e80f3b74c69def261c408baefe677f26421b5b"
+  },
+  {
+    "dataset_index": 73,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "ba0923bad3241ae568a498a86819d94d7cef426926f4ca611ebad97b1af25135"
+  },
+  {
+    "dataset_index": 74,
+    "subject": "Precalculus",
+    "level": 2,
+    "problem_hash": "50cf7dcbd99147a61cb8dee010343f7ac755ed75d34defcbeefd0a4598f713fe"
+  },
+  {
+    "dataset_index": 75,
+    "subject": "Counting & Probability",
+    "level": 4,
+    "problem_hash": "42f6246b390154d4151100f5a4dba893937a78d54e873428565508e25d699c89"
+  },
+  {
+    "dataset_index": 76,
+    "subject": "Intermediate Algebra",
+    "level": 2,
+    "problem_hash": "6b8a6d0450fbd15178075e5f7077febdc3befe9cc2ac4793ee8602c7941dc35f"
+  },
+  {
+    "dataset_index": 77,
+    "subject": "Algebra",
+    "level": 1,
+    "problem_hash": "ccbd64dd94fb896d634a3063aa7f233635d55be3157b94c505b8f11c16bb945b"
+  },
+  {
+    "dataset_index": 78,
+    "subject": "Intermediate Algebra",
+    "level": 4,
+    "problem_hash": "b02cdf915e058ffed46ce092bd322dab716f127851b64c4c535f390cb119d748"
+  },
+  {
+    "dataset_index": 79,
+    "subject": "Prealgebra",
+    "level": 1,
+    "problem_hash": "d24331f9447d4b984812bae88011d8acb1de01b3d14c9a9bed8c5a6248db5c48"
+  },
+  {
+    "dataset_index": 80,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "10cffa339e5e63d4d647c9036b6b9c658d5cbcd1d04b5c39c4603b3cced01248"
+  },
+  {
+    "dataset_index": 81,
+    "subject": "Algebra",
+    "level": 3,
+    "problem_hash": "d326b708ea963c70d7dbedc6a074017ece48be485e2e9a3653c3eb7c1f8ac5e1"
+  },
+  {
+    "dataset_index": 82,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "c846d6c3d95227ef4660c14e1ebc3bd54a5fb4d3929262039a67fc60500662a1"
+  },
+  {
+    "dataset_index": 83,
+    "subject": "Intermediate Algebra",
+    "level": 2,
+    "problem_hash": "249355ea9739bf841f66fc3a35b21ce4afb8473b05b8437ea34d7af433c21811"
+  },
+  {
+    "dataset_index": 84,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "a4d8f42e9352ebb66e3164658e84316e673a9619302b64f19b38a189f4776573"
+  },
+  {
+    "dataset_index": 85,
+    "subject": "Geometry",
+    "level": 4,
+    "problem_hash": "7c153c68683b45330ce303ff0704ad38ad42d30302e2f65125fe572174527da7"
+  },
+  {
+    "dataset_index": 86,
+    "subject": "Prealgebra",
+    "level": 1,
+    "problem_hash": "a0b88382fe03faf21b4ebb5b6496b905af4c19f3eca36875b7fe90f253a66509"
+  },
+  {
+    "dataset_index": 87,
+    "subject": "Algebra",
+    "level": 1,
+    "problem_hash": "879ade7bf73cc4134bec16db3e3f6482109feefe7fd88537615139539f37992d"
+  },
+  {
+    "dataset_index": 88,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "039b99819e1816938a27c32630071c77a67dcd6d59c2e71d294d1a4a38929d75"
+  },
+  {
+    "dataset_index": 89,
+    "subject": "Number Theory",
+    "level": 4,
+    "problem_hash": "bab97b5d5ad8c4f201f56670a52fba2ebf91b4672777474364578d8c93d6fd9d"
+  },
+  {
+    "dataset_index": 90,
+    "subject": "Prealgebra",
+    "level": 3,
+    "problem_hash": "0b827a40a582ee56d0fddb4413b2e5ba74401536feb16b7b8e91a30d74593de1"
+  },
+  {
+    "dataset_index": 91,
+    "subject": "Algebra",
+    "level": 3,
+    "problem_hash": "61945d51337d0a374fd7d4fa2df0f9a5a07fe0c811470dfaf878f02983c48351"
+  },
+  {
+    "dataset_index": 92,
+    "subject": "Counting & Probability",
+    "level": 4,
+    "problem_hash": "d7310f508d1660976bac3c3784fc5a12b8fe0ddf2a748f40c0b3ab651bb8f323"
+  },
+  {
+    "dataset_index": 93,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "20b224c0febd4f8fb74499d2c46e36dacfbff266633f4567d77bd18c636407e4"
+  },
+  {
+    "dataset_index": 94,
+    "subject": "Prealgebra",
+    "level": 5,
+    "problem_hash": "c770c2e41979be715ab6609b28360cecee3fdf9491e2147c469d9f5579a4c333"
+  },
+  {
+    "dataset_index": 95,
+    "subject": "Precalculus",
+    "level": 2,
+    "problem_hash": "ba475efc6a64ea54df24ed96ea556be9f70a0b3e6639647f0c1cbb157b5e5fe6"
+  },
+  {
+    "dataset_index": 96,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "7ae682a7a3c15e177b0d5fef3b1246c730818c69c095bb1bfdb5a55cef1a1422"
+  },
+  {
+    "dataset_index": 97,
+    "subject": "Prealgebra",
+    "level": 1,
+    "problem_hash": "11421d3a5368c22b5bcb4b8b962fa8dcc80b1367b7af60188e15e691f66688bc"
+  },
+  {
+    "dataset_index": 98,
+    "subject": "Prealgebra",
+    "level": 2,
+    "problem_hash": "872e666576d528375f062abdbc4a63247b871416ed817b04d60d09a9a068b8c4"
+  },
+  {
+    "dataset_index": 99,
+    "subject": "Precalculus",
+    "level": 3,
+    "problem_hash": "83c4b0a9bb94a3fe95769e22b6faa3bca7d8ede0cc51e940a68af5c05e5e1ac7"
+  },
+  {
+    "dataset_index": 100,
+    "subject": "Geometry",
+    "level": 5,
+    "problem_hash": "308d197c0ad74e2e8a31dcf0140e88e78fe25818fd0009edcf595735b67031b7"
+  },
+  {
+    "dataset_index": 101,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "9e2bb3be55114b15f137c86d3af005960da7962c3e7cf76f58465fa7d67f9b41"
+  },
+  {
+    "dataset_index": 102,
+    "subject": "Intermediate Algebra",
+    "level": 1,
+    "problem_hash": "d2ccb12c42373cabad0c99f31aa0a25781ac4df4ec1d96854c556ba04ef672c6"
+  },
+  {
+    "dataset_index": 103,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "34c785ee4d2fcfb6ad63f26302c35dcf2e83bb843dd8e5b4d1bbec3ccef2f5de"
+  },
+  {
+    "dataset_index": 104,
+    "subject": "Intermediate Algebra",
+    "level": 4,
+    "problem_hash": "20bf528bcf306572e0c7e18b316908acb1d439191d0d72defbf028b1937c4b43"
+  },
+  {
+    "dataset_index": 105,
+    "subject": "Prealgebra",
+    "level": 3,
+    "problem_hash": "2dfea4099efbc1063586d52ff80e02f35b0f433e0eefb9185931171f97dc151c"
+  },
+  {
+    "dataset_index": 106,
+    "subject": "Intermediate Algebra",
+    "level": 2,
+    "problem_hash": "bac669c1cd55d114634fb00a7fc483d4addfcf7a21fb9e4bb1bd8128575701d2"
+  },
+  {
+    "dataset_index": 107,
+    "subject": "Number Theory",
+    "level": 2,
+    "problem_hash": "833b22d6a909b14229781cbafa681c4422a63a5b3e787dc7d193244377d10396"
+  },
+  {
+    "dataset_index": 108,
+    "subject": "Intermediate Algebra",
+    "level": 3,
+    "problem_hash": "ea09193a26d6551082017869b6421800fbbfd08fd6617b5b4f733b57cf55b22d"
+  },
+  {
+    "dataset_index": 109,
+    "subject": "Precalculus",
+    "level": 5,
+    "problem_hash": "c874d3c99b138a407802e9d10dc7323d4b1ee706e1ce857213e06d65a785d10e"
+  },
+  {
+    "dataset_index": 110,
+    "subject": "Intermediate Algebra",
+    "level": 4,
+    "problem_hash": "1406380ede19f17f6ee5fcf5f615f4d9d28396544c1be2897ca8c7dd4c938bfd"
+  },
+  {
+    "dataset_index": 111,
+    "subject": "Counting & Probability",
+    "level": 3,
+    "problem_hash": "fa9b6b7b02fdac05b4b973bc6a0f3c60a278599b255059cb5c4b32a82a1146b7"
+  },
+  {
+    "dataset_index": 112,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "fcd969843caaec7fb64de00ac63cdb0fa45079fc92520c56b1abc6d2d767bcd5"
+  },
+  {
+    "dataset_index": 113,
+    "subject": "Algebra",
+    "level": 2,
+    "problem_hash": "a655eead24bce6fc50dba8cfa2e4ecd8e0d5bf618018acb2a5948c6cf7c7e672"
+  },
+  {
+    "dataset_index": 114,
+    "subject": "Intermediate Algebra",
+    "level": 3,
+    "problem_hash": "c6d121c090c125ea3c9717ad2f4587cd1a4d33342550e200a77840e3f3d706d0"
+  },
+  {
+    "dataset_index": 115,
+    "subject": "Counting & Probability",
+    "level": 2,
+    "problem_hash": "a579b814198f16db19c26c949c6948e3bde2bf1b936418424cf886b96c9eb9ca"
+  },
+  {
+    "dataset_index": 116,
+    "subject": "Algebra",
+    "level": 2,
+    "problem_hash": "58aa79a68d1128c7b0af61344cbb6042c8270f0ddee5af5cc64c1fed901c9f89"
+  },
+  {
+    "dataset_index": 117,
+    "subject": "Algebra",
+    "level": 2,
+    "problem_hash": "970d2d9a8fa0511b6d6e2da3d002ac166b046ae78dd824ee55e5101d41fe8d66"
+  },
+  {
+    "dataset_index": 118,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "c671cb9b4a049633879110e214de9445b872d9a801138d3fe8afd68a87624e98"
+  },
+  {
+    "dataset_index": 119,
+    "subject": "Prealgebra",
+    "level": 3,
+    "problem_hash": "d9cb9ad2076bf03d3d4c3047e26141d33c56f26a14e52ad135f33cd301e1a859"
+  },
+  {
+    "dataset_index": 120,
+    "subject": "Intermediate Algebra",
+    "level": 2,
+    "problem_hash": "d926b54235ad79aae2ce2ee21081eb9d7aac38726fa2621f78c4661b66443c0f"
+  },
+  {
+    "dataset_index": 121,
+    "subject": "Prealgebra",
+    "level": 2,
+    "problem_hash": "a14fd6d4463d38e03ec55f726774741da3b18e6ef233889ff7f134d6d35202b4"
+  },
+  {
+    "dataset_index": 122,
+    "subject": "Algebra",
+    "level": 3,
+    "problem_hash": "70d5ca3c194bd8782b15b7c038b192042618353f07c929c80c87c6d6650c3d2e"
+  },
+  {
+    "dataset_index": 123,
+    "subject": "Geometry",
+    "level": 4,
+    "problem_hash": "fb3ed7c91ada9c297fec2bf994e9539fdc0c18e6a89cc39befa07e36abbba523"
+  },
+  {
+    "dataset_index": 124,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "85e4c628c652f9b07f2825221cec00f88a2f3d52241cdcef3f298ab420aae5ca"
+  },
+  {
+    "dataset_index": 125,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "875d0eba94a45306e902897f871eb5cff783c8b21fd79172fa5f7f10efa71f03"
+  },
+  {
+    "dataset_index": 126,
+    "subject": "Intermediate Algebra",
+    "level": 4,
+    "problem_hash": "45130b875006e8335a6cda9a31ad6ebc5f90c8b03ac32af4b3ed2a15958d7c23"
+  },
+  {
+    "dataset_index": 127,
+    "subject": "Number Theory",
+    "level": 3,
+    "problem_hash": "bdd63ce36db1d366c27667261f1d40bc95ad8755a5161956734139dd8c54fe7d"
+  },
+  {
+    "dataset_index": 128,
+    "subject": "Algebra",
+    "level": 3,
+    "problem_hash": "94c05748b13f9575a1eb9da0a35cd27d7f66816ae7161798133a39cf4bbbce1e"
+  },
+  {
+    "dataset_index": 129,
+    "subject": "Geometry",
+    "level": 5,
+    "problem_hash": "5aff57970efcd836957b64df2c7390e21d65674962be45ce2f64f9d278830216"
+  },
+  {
+    "dataset_index": 130,
+    "subject": "Number Theory",
+    "level": 4,
+    "problem_hash": "8ff8529451abafea14e1417c231ee5edca6c0484c9705226f4959da2ec08244d"
+  },
+  {
+    "dataset_index": 131,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "c6d5a74dc720dea851aa4cdc1e163efd8495ba6c086e168e9587a40c534a3abe"
+  },
+  {
+    "dataset_index": 132,
+    "subject": "Prealgebra",
+    "level": 3,
+    "problem_hash": "5541c25efb44aeb8f3dbe189f4b6a1c1989d1487f0fd7e7d1feb88bb14c92335"
+  },
+  {
+    "dataset_index": 133,
+    "subject": "Prealgebra",
+    "level": 3,
+    "problem_hash": "d88273b892e4aba8169317ea9c85934d599077500a20c2d661ddf4cc0f6b32ec"
+  },
+  {
+    "dataset_index": 134,
+    "subject": "Intermediate Algebra",
+    "level": 4,
+    "problem_hash": "207a3d715358f58034fa4c7175ed63a86c40ffcef0682ef9452cb650bfa8ca1a"
+  },
+  {
+    "dataset_index": 135,
+    "subject": "Prealgebra",
+    "level": 5,
+    "problem_hash": "fe6ad58e37d1c943f2207884f6e85ba91bd83e213db1c351be8178334bf894ed"
+  },
+  {
+    "dataset_index": 136,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "b543fe6c182f66e61ff35330a96d1135438d0a2ab0ec97ed81d383b42b6d69f2"
+  },
+  {
+    "dataset_index": 137,
+    "subject": "Number Theory",
+    "level": 4,
+    "problem_hash": "b1affabde254f8c0a1e58e7596fa88b934f2db4927920b3d2484c919f9462838"
+  },
+  {
+    "dataset_index": 138,
+    "subject": "Counting & Probability",
+    "level": 4,
+    "problem_hash": "2c0ef3a664bbb57a008b2d5dff65293bd1c7ddebe6ea9cc084a91bd0b1710aab"
+  },
+  {
+    "dataset_index": 139,
+    "subject": "Intermediate Algebra",
+    "level": 3,
+    "problem_hash": "eb31d14fcfdf65bc94673d3418a57e41328fda6e8928f8186fcf83a331b0bab8"
+  },
+  {
+    "dataset_index": 140,
+    "subject": "Number Theory",
+    "level": 4,
+    "problem_hash": "417f045380b359672f56355e9bddefe7b69db4327c2ecc1a1a5f9767b86e81a3"
+  },
+  {
+    "dataset_index": 141,
+    "subject": "Number Theory",
+    "level": 1,
+    "problem_hash": "d7dded843e135fe6b1c12eac9f945ab60bc8eaa060f594b6aadd6e10d99dc3e0"
+  },
+  {
+    "dataset_index": 142,
+    "subject": "Counting & Probability",
+    "level": 5,
+    "problem_hash": "bfbab2f0cfbaaa6b7e3ce7b516543cd14c371ba08f224c5cbf1cfcd12de2ab59"
+  },
+  {
+    "dataset_index": 143,
+    "subject": "Precalculus",
+    "level": 3,
+    "problem_hash": "ebfee16db2a265fffbc3a0215860e4def9b9d3711a57d76706a7115c2ea40fe0"
+  },
+  {
+    "dataset_index": 144,
+    "subject": "Precalculus",
+    "level": 1,
+    "problem_hash": "acdc2ab21bfd9bc9a006c7ba1ede44bd138ccd22099b760fc30e4be76ce8c65b"
+  },
+  {
+    "dataset_index": 145,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "9d940e4d4691b7f50b200b413aacc5209227c1d5704ba2f84de8ece969967fdf"
+  },
+  {
+    "dataset_index": 146,
+    "subject": "Algebra",
+    "level": 3,
+    "problem_hash": "90b34223fd08c322e8fc6a3b51be374629a34965e1966c9eb042652d12af24b8"
+  },
+  {
+    "dataset_index": 147,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "105b07160f6ade0dec48be93f8040ea208e6aaaadbbc5dbf8f05f01f43da2229"
+  },
+  {
+    "dataset_index": 148,
+    "subject": "Algebra",
+    "level": 1,
+    "problem_hash": "5954b016ac5fdc8d8eff4d9721c89ef76de8e9dbef88addf4f93f3f81236584f"
+  },
+  {
+    "dataset_index": 149,
+    "subject": "Number Theory",
+    "level": 2,
+    "problem_hash": "c15f6846cf57b1fa44924ce9204c5efc7c82c45ec74d8d700d0780aed9f1a550"
+  },
+  {
+    "dataset_index": 150,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "f97e756d3e64d721ee93c19fa110b5159c052058a0bb9c7bb73a331c48917c17"
+  },
+  {
+    "dataset_index": 151,
+    "subject": "Precalculus",
+    "level": 5,
+    "problem_hash": "837461d95e976db7dd45b3d00d88a90bbec856f9c3c16750fbb7d5df74b7b204"
+  },
+  {
+    "dataset_index": 152,
+    "subject": "Geometry",
+    "level": 5,
+    "problem_hash": "20fbe4d66d279af24fff74c79482853f6f71891c00c7de80ac50fe9e1fa3586b"
+  },
+  {
+    "dataset_index": 153,
+    "subject": "Counting & Probability",
+    "level": 4,
+    "problem_hash": "1ade41c8f42ec6b145b2fe5b15de97266d00b37af213de0fd73279d6c5cfb8a0"
+  },
+  {
+    "dataset_index": 154,
+    "subject": "Geometry",
+    "level": 5,
+    "problem_hash": "e707d1904aeb5ea23527a85398bd054116a96c9af5dd9bcea1fbfe3232929418"
+  },
+  {
+    "dataset_index": 155,
+    "subject": "Counting & Probability",
+    "level": 4,
+    "problem_hash": "110025700f763512632915b2d5e6bd950ee856994ed7ee21777c1af11716779f"
+  },
+  {
+    "dataset_index": 156,
+    "subject": "Precalculus",
+    "level": 3,
+    "problem_hash": "4f8bc85a1486a28538977fd57c206821b8f160a3459748680d2088323c9a9206"
+  },
+  {
+    "dataset_index": 157,
+    "subject": "Intermediate Algebra",
+    "level": 2,
+    "problem_hash": "c0695a25165249e0f47bc77ec08857a6306acc8b171f8a69b4ceecffbda2a790"
+  },
+  {
+    "dataset_index": 158,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "99410d697fe5f71bcaec86d838e07ae963223a5db01c4d044e2ec64109d70030"
+  },
+  {
+    "dataset_index": 159,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "99a02677859ff931b94b72807f4525c5c7cdf64d78a3efe8e70fcf59924d8fd2"
+  },
+  {
+    "dataset_index": 160,
+    "subject": "Number Theory",
+    "level": 2,
+    "problem_hash": "eeb776fcee96e3f158c2b316cc1be62c8319fcab7f0ed26307158b0bf1a31e3a"
+  },
+  {
+    "dataset_index": 161,
+    "subject": "Algebra",
+    "level": 2,
+    "problem_hash": "d3ac3b095a92ffb853bb5bf4301dd4cd009020a5d81a9f634a83a3c2c4ded67e"
+  },
+  {
+    "dataset_index": 162,
+    "subject": "Prealgebra",
+    "level": 5,
+    "problem_hash": "2a9b739953bb182621291e88087c7d683dd7160d991e1a17d6d3304e32a98019"
+  },
+  {
+    "dataset_index": 163,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "595c61513e48ab5fbfdb4492bbace0e16b04cb5e0babf10fcf6a3b80f0e2116b"
+  },
+  {
+    "dataset_index": 164,
+    "subject": "Precalculus",
+    "level": 2,
+    "problem_hash": "da4e2de97606ab58033b3e8225b5f0fc8f96fcbd2448ec99e396e4cf12b58618"
+  },
+  {
+    "dataset_index": 165,
+    "subject": "Prealgebra",
+    "level": 4,
+    "problem_hash": "22c26249d35a68e7e8f46675e8b392c7b8dd7de6ad895d308a4b3bfd9df32122"
+  },
+  {
+    "dataset_index": 166,
+    "subject": "Prealgebra",
+    "level": 5,
+    "problem_hash": "ded084bb8661b8a21868cb173a133d73ec79bee742c70f8729b8c690a83d1529"
+  },
+  {
+    "dataset_index": 167,
+    "subject": "Algebra",
+    "level": 1,
+    "problem_hash": "ed6bed5931e46dcaf165db4177d42cb726423c06ea56e60de016401e66d3b609"
+  },
+  {
+    "dataset_index": 168,
+    "subject": "Counting & Probability",
+    "level": 5,
+    "problem_hash": "b825c41717e9ba65eb4f2fc2a71c622ff25c54383d1bf3827ec9e1f40bb605a7"
+  },
+  {
+    "dataset_index": 169,
+    "subject": "Geometry",
+    "level": 2,
+    "problem_hash": "07c21cab64a26add0d88941cf30de99b98d6ce3ec97003fa48973071f2ef255f"
+  },
+  {
+    "dataset_index": 170,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "634f193e7ce3aff15dfe4e24e3141ac67f9f48cd2bb6e761f7e5db2ec13c5867"
+  },
+  {
+    "dataset_index": 171,
+    "subject": "Prealgebra",
+    "level": 1,
+    "problem_hash": "ac743a74911ae31f44cf57ee3716e6d7a7522cfff1c2b27647a171bb3851171f"
+  },
+  {
+    "dataset_index": 172,
+    "subject": "Algebra",
+    "level": 1,
+    "problem_hash": "be601cd4ea8b5a6c83950f2ee8074dffe0777a7a10e8e1a7896b8d5215d3121a"
+  },
+  {
+    "dataset_index": 173,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "725ac8e9f53a42626c23d5c229579ea56df94d758d426eeb352cc017b3994a57"
+  },
+  {
+    "dataset_index": 174,
+    "subject": "Algebra",
+    "level": 3,
+    "problem_hash": "c6dac1c9e401af8f8031b0e7df7098164c92332bba8e78c9419e06fc7a0c3b34"
+  },
+  {
+    "dataset_index": 175,
+    "subject": "Intermediate Algebra",
+    "level": 2,
+    "problem_hash": "b418019cfd5a13f698889d5d2785462a07dd1d545883913e70d70f115b0caa4e"
+  },
+  {
+    "dataset_index": 176,
+    "subject": "Number Theory",
+    "level": 3,
+    "problem_hash": "147ba3393b52854e10126de473424401e28000c9f4a7d56a0b1b0aedb1a1bd6d"
+  },
+  {
+    "dataset_index": 177,
+    "subject": "Geometry",
+    "level": 3,
+    "problem_hash": "bc52c575246cdfd10a38ccb83c977f061f15dfee8082d939980638c8c9eb7099"
+  },
+  {
+    "dataset_index": 178,
+    "subject": "Prealgebra",
+    "level": 2,
+    "problem_hash": "19b0eccb5c6096cf6cafc86d2fe503a7ac1c2e1f2ffd90e4a65f748a21713d3f"
+  },
+  {
+    "dataset_index": 179,
+    "subject": "Precalculus",
+    "level": 4,
+    "problem_hash": "9fcb171369d6f267d2c9cd6035aa1082c459659895e513cf4ce34ed7197623a9"
+  },
+  {
+    "dataset_index": 180,
+    "subject": "Prealgebra",
+    "level": 3,
+    "problem_hash": "416a5bbb9c691fab68f07fc417afedba79912fc4a4b2f40b738d6993e760ba2e"
+  },
+  {
+    "dataset_index": 181,
+    "subject": "Algebra",
+    "level": 3,
+    "problem_hash": "f1b787b3a8ecbe4eccaacaa09ae902cf97f77bf59ec3a64d66a5f55f812bf70b"
+  },
+  {
+    "dataset_index": 182,
+    "subject": "Prealgebra",
+    "level": 2,
+    "problem_hash": "c0c9247d99b9ef07964fae8246634b16695f7074bd422cfa8db976540664283f"
+  },
+  {
+    "dataset_index": 183,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "fc12b4a2a711e9624ef12b0facefe337d20ba7f092940afcaed6dc9a86cac511"
+  },
+  {
+    "dataset_index": 184,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "0d22b0cf210f939719df4762a3406aa7f2d206c38e0e3b7ae9a33e0909b66df1"
+  },
+  {
+    "dataset_index": 185,
+    "subject": "Algebra",
+    "level": 1,
+    "problem_hash": "d73b25060fdd96778e36abef744a073f305e95095b65a10e160b340dd527f09d"
+  },
+  {
+    "dataset_index": 186,
+    "subject": "Number Theory",
+    "level": 4,
+    "problem_hash": "53487f9bc0846b0dd4140d9cc32b16813820ddabff18d752068fc62dee8b64f0"
+  },
+  {
+    "dataset_index": 187,
+    "subject": "Algebra",
+    "level": 1,
+    "problem_hash": "406b37233be1f1e89287e855f73df40debaf8bb233f5831f1bab54589fbff5b5"
+  },
+  {
+    "dataset_index": 188,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "06023a7c0c3e8d340eabf1d6fa178f34078f745f3bec821ce2562874f997fa75"
+  },
+  {
+    "dataset_index": 189,
+    "subject": "Geometry",
+    "level": 5,
+    "problem_hash": "469dc23bd837c3ea4d2a3bf8d5eaa0164b84e30207d4dcfa4493169828e98c34"
+  },
+  {
+    "dataset_index": 190,
+    "subject": "Counting & Probability",
+    "level": 5,
+    "problem_hash": "540dd9f8f7aa26340b916a22224101a6ff54e5d4f42b408c4293f22972586b3a"
+  },
+  {
+    "dataset_index": 191,
+    "subject": "Algebra",
+    "level": 2,
+    "problem_hash": "2a9d251a8d88b88b5792246c690402966982a8dadb8acec23ced9253fa019205"
+  },
+  {
+    "dataset_index": 192,
+    "subject": "Geometry",
+    "level": 3,
+    "problem_hash": "db1ae81ddaec8b8f46696f24c95b45b650c96b9698b1a6c82e9fa3fac8dbf5ec"
+  },
+  {
+    "dataset_index": 193,
+    "subject": "Intermediate Algebra",
+    "level": 3,
+    "problem_hash": "27a760cffd13d38c395b7460eec4eb25582b05803cea5c2568e65076300cf220"
+  },
+  {
+    "dataset_index": 194,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "35807b3c18fdf89d3aa25213d054ea16cedf47209c4d78f6d329cef2f3bc125b"
+  },
+  {
+    "dataset_index": 195,
+    "subject": "Intermediate Algebra",
+    "level": 4,
+    "problem_hash": "3d27f5834e554efa975eeb9b3f0bdda10980f532b16e64af6cc836614a533cfc"
+  },
+  {
+    "dataset_index": 196,
+    "subject": "Algebra",
+    "level": 1,
+    "problem_hash": "771720a4ea43605d9943ac20eaa8ef7fca43ff3fd608086c5186678462c0aea4"
+  },
+  {
+    "dataset_index": 197,
+    "subject": "Number Theory",
+    "level": 5,
+    "problem_hash": "672d124f402f330e6e1b39bf4dd3a1f96c59b44bf9f61c6cd649fc78f1de0727"
+  },
+  {
+    "dataset_index": 198,
+    "subject": "Counting & Probability",
+    "level": 3,
+    "problem_hash": "298cb8728f13df636692b338dc3974152eca0fa133419b51869866e07128ec17"
+  },
+  {
+    "dataset_index": 199,
+    "subject": "Prealgebra",
+    "level": 2,
+    "problem_hash": "fd4eca17de574aa4531dcd4aeb0f05b27b67d50695762e6b1017f801a647afc7"
+  },
+  {
+    "dataset_index": 200,
+    "subject": "Prealgebra",
+    "level": 4,
+    "problem_hash": "f4433a3d1755f2538d0cb362c65b777bcea7c070570604f4fe288f5c7b48a2b3"
+  },
+  {
+    "dataset_index": 201,
+    "subject": "Number Theory",
+    "level": 4,
+    "problem_hash": "30b0fe2aaaae3ce98fe25c72c13e0bc46cf08a68bf66b794406e4ca779c73182"
+  },
+  {
+    "dataset_index": 202,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "855d58a3163ed5395e6853131dd8b6c14545b4207523f9488f146741523962cf"
+  },
+  {
+    "dataset_index": 203,
+    "subject": "Intermediate Algebra",
+    "level": 3,
+    "problem_hash": "cedaa4b40e010754e6c44e1bff1618b965641a5256678306ff3ba52c4b6314fd"
+  },
+  {
+    "dataset_index": 204,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "d8a3832f384c80b1b8918ec8dc05d8967bd493edb4e5ced0be395510cfaffbbc"
+  },
+  {
+    "dataset_index": 205,
+    "subject": "Precalculus",
+    "level": 3,
+    "problem_hash": "de18817089f9f5385464f8ad1da5c5899f0de3e4dc3256713dfa4b716784d8c6"
+  },
+  {
+    "dataset_index": 206,
+    "subject": "Precalculus",
+    "level": 2,
+    "problem_hash": "3cc8171e868fb00fff69439058253644a6748720cd49e731ae56c52ed8d1f04b"
+  },
+  {
+    "dataset_index": 207,
+    "subject": "Counting & Probability",
+    "level": 2,
+    "problem_hash": "1c37c5f496d47981ea0ed74210e76fc1dee5dd7da22e6a0f304ccc666c29b4ae"
+  },
+  {
+    "dataset_index": 208,
+    "subject": "Number Theory",
+    "level": 3,
+    "problem_hash": "344744a9000f7476dd35afccfa2ada275bddc004c5c6976cd3bd1212cd81db99"
+  },
+  {
+    "dataset_index": 209,
+    "subject": "Number Theory",
+    "level": 2,
+    "problem_hash": "6a0d50f11a04f229539870387417b1b8872fa7d319f11f9317827c0deafb7df4"
+  },
+  {
+    "dataset_index": 210,
+    "subject": "Prealgebra",
+    "level": 4,
+    "problem_hash": "0c73577589ca3133e954e1d21840ccc74b7bae553313525bc7ecf7dd3f3631b4"
+  },
+  {
+    "dataset_index": 211,
+    "subject": "Prealgebra",
+    "level": 2,
+    "problem_hash": "f0e089d0bc32ebaa1ccf1c28aff4dd8de6df3d422794811bf9e5fcface8d1f52"
+  },
+  {
+    "dataset_index": 212,
+    "subject": "Algebra",
+    "level": 3,
+    "problem_hash": "c7c4ee11f9248bdcc4227ecc54fd7bef8f1c2b510de9118f2625696a66e89080"
+  },
+  {
+    "dataset_index": 213,
+    "subject": "Intermediate Algebra",
+    "level": 4,
+    "problem_hash": "1a5b96775cf8d68f0dfd78d5eb8536101fe0c68bb08e6586b8f003732408c4eb"
+  },
+  {
+    "dataset_index": 214,
+    "subject": "Counting & Probability",
+    "level": 5,
+    "problem_hash": "2496d23c5d363d7d5df45376ff7ef5c485ef80edbb5692f2238c5a8b3f3af5d7"
+  },
+  {
+    "dataset_index": 215,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "30586b2bf9e10aa9ef1b0f5220d832456a1010099a66269fb48024258fee646f"
+  },
+  {
+    "dataset_index": 216,
+    "subject": "Prealgebra",
+    "level": 4,
+    "problem_hash": "9f1278816bcf7c88e424fb031ab27b1b8ede7a93af8e6aa435d6ee2d73c426ed"
+  },
+  {
+    "dataset_index": 217,
+    "subject": "Number Theory",
+    "level": 4,
+    "problem_hash": "68260d023f3866c05257c37fcc1f71a1064ad7da7d19a7959cdf414c09f910f7"
+  },
+  {
+    "dataset_index": 218,
+    "subject": "Algebra",
+    "level": 2,
+    "problem_hash": "d5454ff8b074484d2f862a726295213eed8cca214ca7f00c2acdbb39e9159926"
+  },
+  {
+    "dataset_index": 219,
+    "subject": "Counting & Probability",
+    "level": 4,
+    "problem_hash": "cf2390a1d7c280c9d58df43608cee4762024c4ac4ba6a91c2f722e475bdb7d0a"
+  },
+  {
+    "dataset_index": 220,
+    "subject": "Prealgebra",
+    "level": 5,
+    "problem_hash": "f03b793a56f660851960aed0eb846fa18feb857735e6cfd5985b95f246a081ac"
+  },
+  {
+    "dataset_index": 221,
+    "subject": "Number Theory",
+    "level": 3,
+    "problem_hash": "18e80788b4b872e1161703c808df8c603c6e1095d723db3109d796e4edd8bf0d"
+  },
+  {
+    "dataset_index": 222,
+    "subject": "Geometry",
+    "level": 4,
+    "problem_hash": "e604cf7ac49510f3a04e506c5bf0109c6aba3fcff97d64c3b0b5c531b34c55fa"
+  },
+  {
+    "dataset_index": 223,
+    "subject": "Number Theory",
+    "level": 3,
+    "problem_hash": "741d46355cb94c7b37a0e185ea70e11cd238fc92a391a5dbe9232c3024ee7733"
+  },
+  {
+    "dataset_index": 224,
+    "subject": "Precalculus",
+    "level": 4,
+    "problem_hash": "2b29fac0b3ae021d857976490f6a48f95265bd9fb5a95decca5d932766c0e767"
+  },
+  {
+    "dataset_index": 225,
+    "subject": "Algebra",
+    "level": 3,
+    "problem_hash": "c3d53a90f78f4849cf04f35049e93b1e992a28fc17b3078317dce414f6d87be9"
+  },
+  {
+    "dataset_index": 226,
+    "subject": "Counting & Probability",
+    "level": 3,
+    "problem_hash": "c7ba362f4415c1ef16dd4a4da74563468e9b4382dda51d803f84195300d45fb6"
+  },
+  {
+    "dataset_index": 227,
+    "subject": "Precalculus",
+    "level": 3,
+    "problem_hash": "16d570915e5bae986a3be0bcacf815a39589f443f53d23a2b4aba24c49f88dfa"
+  },
+  {
+    "dataset_index": 228,
+    "subject": "Precalculus",
+    "level": 4,
+    "problem_hash": "f869d000d792c3f6151277e19160640d5a18bf2b00a7105dfe16fb33db089ec3"
+  },
+  {
+    "dataset_index": 229,
+    "subject": "Prealgebra",
+    "level": 4,
+    "problem_hash": "a375aed6cdcf2ae5ceaa6bef83c1efaee783faa9db8f5ce55093bcc30bd31310"
+  },
+  {
+    "dataset_index": 230,
+    "subject": "Intermediate Algebra",
+    "level": 4,
+    "problem_hash": "89d60cc808f5f3ceb870d3081e4739eafe0285f47611b98189da8e3553ad1ee1"
+  },
+  {
+    "dataset_index": 231,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "32cddff8ffea5f136cd072d77adf166b26cdc199133a9d73b656b706761f7842"
+  },
+  {
+    "dataset_index": 232,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "6b6ddd883f961ec8399b337510d9f09095badc08c8bb7b79710ad25c033fdbac"
+  },
+  {
+    "dataset_index": 233,
+    "subject": "Precalculus",
+    "level": 2,
+    "problem_hash": "348ba3f25998dd62ee62ebfc8cd11637f8b1a2189cbea119eaec767751066248"
+  },
+  {
+    "dataset_index": 234,
+    "subject": "Intermediate Algebra",
+    "level": 3,
+    "problem_hash": "f6d509b023c6eb42f37c94d9b03a87cada2b8de174d72808e53e69d73770f5a2"
+  },
+  {
+    "dataset_index": 235,
+    "subject": "Prealgebra",
+    "level": 4,
+    "problem_hash": "26317a9ce7c1915af71bc1887d96a7bff1b65081b4d41e805146634c452acfa2"
+  },
+  {
+    "dataset_index": 236,
+    "subject": "Precalculus",
+    "level": 4,
+    "problem_hash": "7ac26c595ca51f1d4aaef876dcaa78fe1e7ff3b9aea176ac312b4ed1dba9389c"
+  },
+  {
+    "dataset_index": 237,
+    "subject": "Intermediate Algebra",
+    "level": 1,
+    "problem_hash": "2cfd846dd0e95f8e267e9058a3b25e0af2e0b119dadb73d0a3936fb63dffb59c"
+  },
+  {
+    "dataset_index": 238,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "8d90edcb6a60de3c843da22223b4d96ba1cd7a1f21960526ecbae6824e710e97"
+  },
+  {
+    "dataset_index": 239,
+    "subject": "Geometry",
+    "level": 5,
+    "problem_hash": "689245c7b09d749347e0aa03c959835238a5bb92ee724ea4b1a55c65071d3ecf"
+  },
+  {
+    "dataset_index": 240,
+    "subject": "Prealgebra",
+    "level": 4,
+    "problem_hash": "a79f44da04311ea2d0bf97fc038fd629eaaf8b56d9d7f5522eabb39d2436ddac"
+  },
+  {
+    "dataset_index": 241,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "f7249dac14e9c3fb2d75d5f142fcfc7105bca44f5b9e4f9fd7eb80745eaabf61"
+  },
+  {
+    "dataset_index": 242,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "ea32874da60af55b9bc54c255782d2c188dbf1d7e2a853e47ccbdbf65da42aaa"
+  },
+  {
+    "dataset_index": 243,
+    "subject": "Geometry",
+    "level": 2,
+    "problem_hash": "371282371b8c9111e5fdbdefe91a2146b56e52403c023c642732ba859595af9e"
+  },
+  {
+    "dataset_index": 244,
+    "subject": "Prealgebra",
+    "level": 5,
+    "problem_hash": "ba0672b56ea7af71803e0cc4d26f45d89930387a38c73b38e2bca22424db355b"
+  },
+  {
+    "dataset_index": 245,
+    "subject": "Intermediate Algebra",
+    "level": 4,
+    "problem_hash": "7f44bf10f0323d219d85e96283341f30345e76e71e70790fa39dde3795235f2b"
+  },
+  {
+    "dataset_index": 246,
+    "subject": "Algebra",
+    "level": 2,
+    "problem_hash": "6438a6937d53ea92c38d7cd4f7dc0344405b4d467dcefba09bd4c5ccab40c9fd"
+  },
+  {
+    "dataset_index": 247,
+    "subject": "Intermediate Algebra",
+    "level": 3,
+    "problem_hash": "80f39d3390fc053f32e1c3bef711372ccf1e6ec9f13dba46e1d4bf429f64854e"
+  },
+  {
+    "dataset_index": 248,
+    "subject": "Precalculus",
+    "level": 4,
+    "problem_hash": "6c7021e293bd12313ae60ee2c5d77d0c6dcfd2420aed34cb9cf3859920dbcce8"
+  },
+  {
+    "dataset_index": 249,
+    "subject": "Number Theory",
+    "level": 4,
+    "problem_hash": "8658bcbdfcba8f2a373b5296ea2312e002caa58e45f89277dd3343f5a0c74d34"
+  },
+  {
+    "dataset_index": 250,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "54476c898c06b4d41edab33bf38cd5f7274e98dadc2683f5ec33d19c7606e24c"
+  },
+  {
+    "dataset_index": 251,
+    "subject": "Counting & Probability",
+    "level": 5,
+    "problem_hash": "01459c7e709c5f63fb310c24927ece62152fd4c59ac8b1e5ec4002cd2e005ea0"
+  },
+  {
+    "dataset_index": 252,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "682c52b39ca699ee241d94546af596ed788b470fbd199a16a1dfcec3bd76ceff"
+  },
+  {
+    "dataset_index": 253,
+    "subject": "Prealgebra",
+    "level": 3,
+    "problem_hash": "addef45c912e96ae7fe22a427f0cd460e16ce7b8a3a28e41cdb5b939505ebfa7"
+  },
+  {
+    "dataset_index": 254,
+    "subject": "Counting & Probability",
+    "level": 5,
+    "problem_hash": "db30fdde2908dad1f75dada8f1b303aae354bf289ba9b99e2a453a18108ae698"
+  },
+  {
+    "dataset_index": 255,
+    "subject": "Precalculus",
+    "level": 2,
+    "problem_hash": "18d193f8257b028efadd19ac0b766ad6cbe1282c411dd391ce091c05969948bb"
+  },
+  {
+    "dataset_index": 256,
+    "subject": "Prealgebra",
+    "level": 3,
+    "problem_hash": "290dac5cd0e32bdb4cb80588b6ee2487fafb3cb4e90fe5e707e2825373a873be"
+  },
+  {
+    "dataset_index": 257,
+    "subject": "Geometry",
+    "level": 4,
+    "problem_hash": "b8580f42d53ea203040bb2b619fea60ef2d85eb219e2b91948c9fd7e3f7fd2e4"
+  },
+  {
+    "dataset_index": 258,
+    "subject": "Algebra",
+    "level": 3,
+    "problem_hash": "00c9e88229df3655c6140db9d21489a77d0422beb4c8b677d2383b360e127aba"
+  },
+  {
+    "dataset_index": 259,
+    "subject": "Intermediate Algebra",
+    "level": 1,
+    "problem_hash": "ed5047e4203ae9da50411995e04cc199c6e61531306398b7609ad37fd4eab3dd"
+  },
+  {
+    "dataset_index": 260,
+    "subject": "Precalculus",
+    "level": 3,
+    "problem_hash": "88f13087730d907cb1bd2e6debd83cbca36d4caec7ae9497583beee063ff47bd"
+  },
+  {
+    "dataset_index": 261,
+    "subject": "Geometry",
+    "level": 3,
+    "problem_hash": "4fb358a8bb5d777f4f67381b4086962439c582488fd6dae217187ed04db02f80"
+  },
+  {
+    "dataset_index": 262,
+    "subject": "Prealgebra",
+    "level": 1,
+    "problem_hash": "c09e5e90620ffea50d7993bca68c70467b2001fd14167b8b2586b1d4c02aa50c"
+  },
+  {
+    "dataset_index": 263,
+    "subject": "Geometry",
+    "level": 4,
+    "problem_hash": "c4b2a3197c37642f47b621f5f2913e5e8881162907614d68b652ba8a2a3c6d95"
+  },
+  {
+    "dataset_index": 264,
+    "subject": "Geometry",
+    "level": 5,
+    "problem_hash": "10ee614f813fb85876072bf28d7d2b014e4dd432b30ffc9bb094576ce954764e"
+  },
+  {
+    "dataset_index": 265,
+    "subject": "Algebra",
+    "level": 2,
+    "problem_hash": "8fcdcb8fed093b73ed1a799a1059d66c85320761dbeca669167dbbd764def071"
+  },
+  {
+    "dataset_index": 266,
+    "subject": "Prealgebra",
+    "level": 3,
+    "problem_hash": "089bb5687adc09a0268163f1c1e5038ad0574e0a9d294c53589b3a3755a786ae"
+  },
+  {
+    "dataset_index": 267,
+    "subject": "Geometry",
+    "level": 1,
+    "problem_hash": "182058680439bb2926289e81587fe7810c30f5f39cd4410a851f07d41e3c3d1e"
+  },
+  {
+    "dataset_index": 268,
+    "subject": "Number Theory",
+    "level": 1,
+    "problem_hash": "7eef99da5065d781a0e3f2e4c1e2c8610db38e775d3f2cbc0b5a0f8cc683924c"
+  },
+  {
+    "dataset_index": 269,
+    "subject": "Counting & Probability",
+    "level": 3,
+    "problem_hash": "275e471966402876197baa81f7bb91f667fe47739830cacc5cbd1159147eb1ed"
+  },
+  {
+    "dataset_index": 270,
+    "subject": "Algebra",
+    "level": 1,
+    "problem_hash": "36549bf9bca489f424e66b9703cceba42803467b99a825b3b0fb5ff15e902658"
+  },
+  {
+    "dataset_index": 271,
+    "subject": "Number Theory",
+    "level": 4,
+    "problem_hash": "c1ba8ee808fa08011466cbca30436f037acbaad89db9c9e5a1a2d8e66a768e49"
+  },
+  {
+    "dataset_index": 272,
+    "subject": "Number Theory",
+    "level": 4,
+    "problem_hash": "44dff58b91a2af0775778f18d91815f114e01f82a58e9b51ded7bc1ace154516"
+  },
+  {
+    "dataset_index": 273,
+    "subject": "Prealgebra",
+    "level": 4,
+    "problem_hash": "33586925a35e980a15d8107d4bca774ec28eedc0f667289dac6e412b00ca28d8"
+  },
+  {
+    "dataset_index": 274,
+    "subject": "Geometry",
+    "level": 5,
+    "problem_hash": "d18486b513097da3c26b40b4f20e797e0fb5540e9b7ca1d62bcce80556a62687"
+  },
+  {
+    "dataset_index": 275,
+    "subject": "Algebra",
+    "level": 2,
+    "problem_hash": "ffb4f93ff37a59418534e7e0d73df3bff7753e14bf83c2db9418902000f6ae66"
+  },
+  {
+    "dataset_index": 276,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "7d9c91b11716334a46ac07584f260f76e604bbf4434b50716d42f505a0354c33"
+  },
+  {
+    "dataset_index": 277,
+    "subject": "Prealgebra",
+    "level": 4,
+    "problem_hash": "f0b851dd6fd38fda96c2826a5574fce660b7e81619ca42b1922e4b13afa08608"
+  },
+  {
+    "dataset_index": 278,
+    "subject": "Number Theory",
+    "level": 3,
+    "problem_hash": "fa47f0d403aacf3626cb827031d1eabfb76ffee47d785e7df3c8cb9c1f56c6a4"
+  },
+  {
+    "dataset_index": 279,
+    "subject": "Prealgebra",
+    "level": 5,
+    "problem_hash": "4d64ddf7a66c37f25ed140ad31b6b51e6150ec5f2dae03e70f9cf04885b6c80f"
+  },
+  {
+    "dataset_index": 280,
+    "subject": "Number Theory",
+    "level": 4,
+    "problem_hash": "1b648c5361cba762a2ed1c4cee97dbe689b80958f2e6924decbd67ac4872f135"
+  },
+  {
+    "dataset_index": 281,
+    "subject": "Prealgebra",
+    "level": 4,
+    "problem_hash": "82705183a8d76dde3310e839aa880a86691f76654ac9dd07c455f160ceea5f04"
+  },
+  {
+    "dataset_index": 282,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "24c5a4a5f824596c44f3fadf5797902794d89ab4d37be454655e81d93ce6a109"
+  },
+  {
+    "dataset_index": 283,
+    "subject": "Prealgebra",
+    "level": 3,
+    "problem_hash": "e2d8f2f137623cb36e431194c988539a56681e9bb9f1e92c9213837fa0f3d185"
+  },
+  {
+    "dataset_index": 284,
+    "subject": "Precalculus",
+    "level": 5,
+    "problem_hash": "8da37451484764deae0a375618f1e09501825eff2bedcc4feac12602659e4d13"
+  },
+  {
+    "dataset_index": 285,
+    "subject": "Intermediate Algebra",
+    "level": 4,
+    "problem_hash": "401f3c90030083a50e71b615f09f6f1f4f7af4d8ebc03e836c44282b9d10a736"
+  },
+  {
+    "dataset_index": 286,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "0717e6f5830d07e3fcd6841fe2b67440dc1a6adf0f8cf47bbc939d8576078aed"
+  },
+  {
+    "dataset_index": 287,
+    "subject": "Number Theory",
+    "level": 5,
+    "problem_hash": "0c2ff9877c8813b84bc323b166a90fe95de1031852f40bf56bd9e2b00942ae03"
+  },
+  {
+    "dataset_index": 288,
+    "subject": "Precalculus",
+    "level": 5,
+    "problem_hash": "403a4a09ca32cc43ab775cc46fdfe195f7a7834b2e7ba4ac279acc83f61dd3b3"
+  },
+  {
+    "dataset_index": 289,
+    "subject": "Intermediate Algebra",
+    "level": 3,
+    "problem_hash": "a1186f9ce3e2aa941f5f0e479f224ce67643ddac877202fe2d61c43c8411e0ba"
+  },
+  {
+    "dataset_index": 290,
+    "subject": "Algebra",
+    "level": 3,
+    "problem_hash": "7e04629197e1797d587fb542101a7391272c82609681c23dead67c8580503a2d"
+  },
+  {
+    "dataset_index": 291,
+    "subject": "Counting & Probability",
+    "level": 4,
+    "problem_hash": "5ee2b41de599a9e2450d726f7333008427566758c5b69711d0d9056d0bcb8753"
+  },
+  {
+    "dataset_index": 292,
+    "subject": "Intermediate Algebra",
+    "level": 4,
+    "problem_hash": "40136518baf89fa229bb590891235cf5dfbe8d1f020b61f3104b5716fabd3456"
+  },
+  {
+    "dataset_index": 293,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "236a39b06f06fa85b64cb94859e856679aadcc79d7d896db5266137d1c6494ae"
+  },
+  {
+    "dataset_index": 294,
+    "subject": "Number Theory",
+    "level": 4,
+    "problem_hash": "bfde1df7603ed7e923d570dc6eb576bfbef45ed420272d6bfa8d84efb28a6441"
+  },
+  {
+    "dataset_index": 295,
+    "subject": "Precalculus",
+    "level": 3,
+    "problem_hash": "8500b63e544d53719725fa40188fdd4cb7c8a880fd8b992c9542352c8e24f055"
+  },
+  {
+    "dataset_index": 296,
+    "subject": "Intermediate Algebra",
+    "level": 2,
+    "problem_hash": "949ace3ea636294ec0e96118eaf4bc118a112cd0cc5fa5050dada36b533978c4"
+  },
+  {
+    "dataset_index": 297,
+    "subject": "Number Theory",
+    "level": 4,
+    "problem_hash": "8279c96702c2190bb36cf45c43e451b817da18977ea61233d5a31568d5dd385d"
+  },
+  {
+    "dataset_index": 298,
+    "subject": "Precalculus",
+    "level": 4,
+    "problem_hash": "6321ead024dec705dedad15d16fe54be391b33a3bf1c8e2e17886291dc2ff832"
+  },
+  {
+    "dataset_index": 299,
+    "subject": "Geometry",
+    "level": 4,
+    "problem_hash": "6d85c9c3d1bebcd4ee4e7a6e3a6a4c2a0407965f4c509241b54fd2dc7c78b331"
+  },
+  {
+    "dataset_index": 300,
+    "subject": "Counting & Probability",
+    "level": 4,
+    "problem_hash": "9c79ab08e94ce2f79e038d7c5b90adfe23d5c15ee362386ea5377aba6bf90ab0"
+  },
+  {
+    "dataset_index": 301,
+    "subject": "Prealgebra",
+    "level": 5,
+    "problem_hash": "388512a8aecc7278f4b22c64c99675791654d2578142edff7bf4b15678bad34e"
+  },
+  {
+    "dataset_index": 302,
+    "subject": "Prealgebra",
+    "level": 4,
+    "problem_hash": "1b6a055638b7017ff3fa5a325c87ef397638ea7949303195b8e40c565e2365bb"
+  },
+  {
+    "dataset_index": 303,
+    "subject": "Geometry",
+    "level": 5,
+    "problem_hash": "a1fc14c69dc1e740436740a36a99bbb8fd36c3847a90f85d8de08472bf013360"
+  },
+  {
+    "dataset_index": 304,
+    "subject": "Intermediate Algebra",
+    "level": 3,
+    "problem_hash": "8778dbf42c378ea991b86c241afe2b9d3a11328e17f7c53b3b0d0d647c378783"
+  },
+  {
+    "dataset_index": 305,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "3d78886ad465903660446f14ad691fd6cfcd7b737ee68994c1fbb716e2c77801"
+  },
+  {
+    "dataset_index": 306,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "97eec94d7cbdeb9260f84e9ec5438ac205e617fb98ac379f480fe99bde1024ad"
+  },
+  {
+    "dataset_index": 307,
+    "subject": "Precalculus",
+    "level": 2,
+    "problem_hash": "263ac60dbdbc20a7c6d125458d9d49a20205c3928469078046f5d4a5a16e3e2f"
+  },
+  {
+    "dataset_index": 308,
+    "subject": "Geometry",
+    "level": 5,
+    "problem_hash": "9f7060847b17a410c58c030a98390ca833a3a6f8b5d2bd2910e638607755c52e"
+  },
+  {
+    "dataset_index": 309,
+    "subject": "Number Theory",
+    "level": 3,
+    "problem_hash": "338ec4b7aa07c8e76da5e1d5524f124dd4dbf26fbf3af313c1a8039ed4b10bdf"
+  },
+  {
+    "dataset_index": 310,
+    "subject": "Algebra",
+    "level": 2,
+    "problem_hash": "591ae9d4fd5abc4925bcda483c506a3c12288401cb430fdf6af565965774b621"
+  },
+  {
+    "dataset_index": 311,
+    "subject": "Number Theory",
+    "level": 4,
+    "problem_hash": "f5d8904f7d2752dcc2b33f72edae31579d99e0b56d1ae16f5508f674c6b71c0c"
+  },
+  {
+    "dataset_index": 312,
+    "subject": "Intermediate Algebra",
+    "level": 1,
+    "problem_hash": "90b555d3e2e1417166a5313e0586de5664b2036e67dfed88e5e4f03d21d106ea"
+  },
+  {
+    "dataset_index": 313,
+    "subject": "Prealgebra",
+    "level": 5,
+    "problem_hash": "75d6263dc586a6eb8867d2e367f19063744baa229b1cd253bd06fe42fea0e9a2"
+  },
+  {
+    "dataset_index": 314,
+    "subject": "Geometry",
+    "level": 2,
+    "problem_hash": "9d44c5d7240845314767d7e89da7764aba1a20bf0d97028515a0258a21a797bd"
+  },
+  {
+    "dataset_index": 315,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "b8f32a361ea5e3f0e7135cea5a8b8fd26b865e982f16a507ab08aae3842e4984"
+  },
+  {
+    "dataset_index": 316,
+    "subject": "Algebra",
+    "level": 2,
+    "problem_hash": "998f139e7ebadff1453f4c2cd0604bfdab1af6a3dd1b5f868f4d84e084228267"
+  },
+  {
+    "dataset_index": 317,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "db71c02668d2f448cb64912a4c0c5b60c60c68c3ba38ae03070bcf6db580cdd3"
+  },
+  {
+    "dataset_index": 318,
+    "subject": "Algebra",
+    "level": 2,
+    "problem_hash": "c078a92ffe21e87b97cdc61b8262a5dcca752e53a156cfd7b8e485deeb9410a4"
+  },
+  {
+    "dataset_index": 319,
+    "subject": "Algebra",
+    "level": 3,
+    "problem_hash": "c49c7eb1eebbab26beafe034cc5ca8d5f22c207d5e6eee23d4e12611796fa435"
+  },
+  {
+    "dataset_index": 320,
+    "subject": "Geometry",
+    "level": 5,
+    "problem_hash": "90b6c27978ac3e06bc1e538facfd5d2d79002271917e746fb498f572cfe30b73"
+  },
+  {
+    "dataset_index": 321,
+    "subject": "Prealgebra",
+    "level": 5,
+    "problem_hash": "fd8ad7d8a05fa9d31a615116f463571348a51486ce94add7fadaffe4d90cdc00"
+  },
+  {
+    "dataset_index": 322,
+    "subject": "Algebra",
+    "level": 3,
+    "problem_hash": "cdd8a5829f2c537a49a34cf2599a233a437dfa31f07ec3236410bcac73f1ca58"
+  },
+  {
+    "dataset_index": 323,
+    "subject": "Counting & Probability",
+    "level": 5,
+    "problem_hash": "dc15832ee2e8a37c145e5b85b172a7c666e4b644630bbbb67129603b1ced0994"
+  },
+  {
+    "dataset_index": 324,
+    "subject": "Geometry",
+    "level": 4,
+    "problem_hash": "0fcd8853f3ed24e7546fea6e92b92279da6af7ffa8ca03b8761dcbbbff3703f5"
+  },
+  {
+    "dataset_index": 325,
+    "subject": "Geometry",
+    "level": 2,
+    "problem_hash": "dd68228c648af3b4d2b2f3a10fdfb941ebb9c173ff93dae79a06ce9311f6edd5"
+  },
+  {
+    "dataset_index": 326,
+    "subject": "Precalculus",
+    "level": 2,
+    "problem_hash": "a43bab88de2cec4f8206bbd401775355bd11a8d63bcc9de5925158ba1ec73017"
+  },
+  {
+    "dataset_index": 327,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "3971509a6a409c12c6cbb46ffc6c167a4811945f0231be58ca9eb8e571b65e08"
+  },
+  {
+    "dataset_index": 328,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "86fe2b71d0368de90d065d8c03b3fb2be957b70b3f855308d45ddffd28ac47af"
+  },
+  {
+    "dataset_index": 329,
+    "subject": "Prealgebra",
+    "level": 4,
+    "problem_hash": "768eea8294e36d2172b7b3c5b60a69cd2be49edcf9265986f2a9e8837072562c"
+  },
+  {
+    "dataset_index": 330,
+    "subject": "Counting & Probability",
+    "level": 5,
+    "problem_hash": "618b0b8eca7e20a0bfaeaff8b6d22fadf2c596b22104fd7f9ed2126edf7f5e93"
+  },
+  {
+    "dataset_index": 331,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "5bcf55d1d92e8d5de6a508e2eb76cd4eebc7f185f018345d40a4336836064315"
+  },
+  {
+    "dataset_index": 332,
+    "subject": "Intermediate Algebra",
+    "level": 4,
+    "problem_hash": "1dc6d52ee4cb4d2d0ccfff5c4278d526e2a8acee3933965b4492221bba1bf7d4"
+  },
+  {
+    "dataset_index": 333,
+    "subject": "Intermediate Algebra",
+    "level": 4,
+    "problem_hash": "3777ada5111d050721a26e064976119e01ca61f07ba54f8510540f525c7809b2"
+  },
+  {
+    "dataset_index": 334,
+    "subject": "Algebra",
+    "level": 3,
+    "problem_hash": "316d283ee0cfae7476841755158985b08f44b9c9396ed2b96edc57552c8a8e4a"
+  },
+  {
+    "dataset_index": 335,
+    "subject": "Number Theory",
+    "level": 4,
+    "problem_hash": "76b85c54dae8973dc34213c5b6791511985194e4ba36fda7f4594f18b43f76aa"
+  },
+  {
+    "dataset_index": 336,
+    "subject": "Algebra",
+    "level": 1,
+    "problem_hash": "110c5659b36090212aa6eab7f176c4554190b793f30e77d8d4985c130c9d2314"
+  },
+  {
+    "dataset_index": 337,
+    "subject": "Prealgebra",
+    "level": 3,
+    "problem_hash": "f8e590eece500b17b58d07e912a841dde20b30e349e335eff9c7ec52f281913d"
+  },
+  {
+    "dataset_index": 338,
+    "subject": "Number Theory",
+    "level": 3,
+    "problem_hash": "134a1759a03cfe675d0d8fe8a74aace193b69f1686b4200bf0202a9f293d24b7"
+  },
+  {
+    "dataset_index": 339,
+    "subject": "Intermediate Algebra",
+    "level": 3,
+    "problem_hash": "983f209ff3498a0165c3586deda660d7d6f6e8ecbc87b1bb674909146e38aa3f"
+  },
+  {
+    "dataset_index": 340,
+    "subject": "Precalculus",
+    "level": 3,
+    "problem_hash": "aca2fae2cc35d0631431c91cd83ac1d14ff235bd120543459c74614910d58eda"
+  },
+  {
+    "dataset_index": 341,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "f06604712fcda55d42ab40f164442a6d55490cbcee413bd557c0ddd9f4536b8f"
+  },
+  {
+    "dataset_index": 342,
+    "subject": "Prealgebra",
+    "level": 3,
+    "problem_hash": "326dbbc889c0125f67ff931af36358980c7519a5e4a67b2ceae78fb5d244fb52"
+  },
+  {
+    "dataset_index": 343,
+    "subject": "Counting & Probability",
+    "level": 2,
+    "problem_hash": "634ca2fea1fd47205eb6bab717e54943b283b75055bb369de31734e4a79d55f6"
+  },
+  {
+    "dataset_index": 344,
+    "subject": "Intermediate Algebra",
+    "level": 2,
+    "problem_hash": "dd453e510fa52be0b835d95f13233cfc7a9c1a40c9926dcf21cbcd3f3314d823"
+  },
+  {
+    "dataset_index": 345,
+    "subject": "Algebra",
+    "level": 3,
+    "problem_hash": "62a64f003e792a29b92e75721b2da0b3ad11364fea28f02f63f21cf6b279fa60"
+  },
+  {
+    "dataset_index": 346,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "925e17873cd4de252079c6aa109b23d60cec33b2b938d79d2c608e85411a99ce"
+  },
+  {
+    "dataset_index": 347,
+    "subject": "Algebra",
+    "level": 3,
+    "problem_hash": "48fe16b20f7d47eaad908cf2c56ee48112fea30594cc8474f97fbb72aeeba56a"
+  },
+  {
+    "dataset_index": 348,
+    "subject": "Counting & Probability",
+    "level": 2,
+    "problem_hash": "c9bc24f66a5e4d45958e3ad0249a2d21ef504def20fc9adf4a16e8e42bae4aa1"
+  },
+  {
+    "dataset_index": 349,
+    "subject": "Counting & Probability",
+    "level": 4,
+    "problem_hash": "593ccf832b25db4777517f3af06ec5f70bae609f8a8bbb1a2241beefe90ca14d"
+  },
+  {
+    "dataset_index": 350,
+    "subject": "Number Theory",
+    "level": 2,
+    "problem_hash": "b97084a3251c3082a7650fb194909a29097f359f48ff81026570a6d94f11e8cb"
+  },
+  {
+    "dataset_index": 351,
+    "subject": "Precalculus",
+    "level": 3,
+    "problem_hash": "54f06707e9088c14814c62899047e4910de8a6ddff48f090ad10a2adf2ef1769"
+  },
+  {
+    "dataset_index": 352,
+    "subject": "Precalculus",
+    "level": 4,
+    "problem_hash": "5302e2977482d4822e4638e90c6742097291c2989bc10905676bad634568cbef"
+  },
+  {
+    "dataset_index": 353,
+    "subject": "Counting & Probability",
+    "level": 4,
+    "problem_hash": "24ebd2d8b6bca8755a75564f0880542a67defcbb10948dae48f478131576c518"
+  },
+  {
+    "dataset_index": 354,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "6eeda9461f8cdbff81bd53e802afbd530f25752ca24dcd40777c633319f1a7d4"
+  },
+  {
+    "dataset_index": 355,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "1a69e5512ce26b090cee49a9b43023ce020b94f6fd54e6a211871ca3b77bd538"
+  },
+  {
+    "dataset_index": 356,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "3e0dfc02ba4c8a7518f6df18e2b3786696a69aa1e391783201edc679cafd0f6e"
+  },
+  {
+    "dataset_index": 357,
+    "subject": "Prealgebra",
+    "level": 5,
+    "problem_hash": "8c895bed87902464229bf31ce487119ad9f2a49a16d3bfc69fd7bc5a3fe9dfb8"
+  },
+  {
+    "dataset_index": 358,
+    "subject": "Intermediate Algebra",
+    "level": 2,
+    "problem_hash": "225be699edbd15f607886ff4118460a1a180bc746d283d6d4ee1b9983eff9e54"
+  },
+  {
+    "dataset_index": 359,
+    "subject": "Intermediate Algebra",
+    "level": 4,
+    "problem_hash": "55f20cb38efb1d661bc4850d0d825966ad3c76fefb30cdd05b1cc798fa4ec3f9"
+  },
+  {
+    "dataset_index": 360,
+    "subject": "Precalculus",
+    "level": 3,
+    "problem_hash": "b711c88650f526bb12893da80aa39e9f863d7350ea14e00240240bb15cbcee0a"
+  },
+  {
+    "dataset_index": 361,
+    "subject": "Intermediate Algebra",
+    "level": 4,
+    "problem_hash": "502d80fb4762842bdbed9bf0c558acbfa5589d82951e3620da0603769c665516"
+  },
+  {
+    "dataset_index": 362,
+    "subject": "Counting & Probability",
+    "level": 1,
+    "problem_hash": "72312dc575ac7eee4e3ca63941e4b9a94f20da039cdd555653112615f1429444"
+  },
+  {
+    "dataset_index": 363,
+    "subject": "Algebra",
+    "level": 2,
+    "problem_hash": "a54f6f0e17580f0b807139f3ba2061533f8ea8a8759c8fdc42a887bca14b1f84"
+  },
+  {
+    "dataset_index": 364,
+    "subject": "Intermediate Algebra",
+    "level": 4,
+    "problem_hash": "25996f178381abc454c025ecb1a52ca519e66dcd27bb8456f9584835c6b527bb"
+  },
+  {
+    "dataset_index": 365,
+    "subject": "Number Theory",
+    "level": 5,
+    "problem_hash": "cba06fc4c0c5218780ab13d482698399ce59ab054ce3d66c1602e3092535dcbe"
+  },
+  {
+    "dataset_index": 366,
+    "subject": "Number Theory",
+    "level": 4,
+    "problem_hash": "e852f5af104e1c744a6e1973ee2c30ecf59c6046b5afc0e424a8d9e6700a12f7"
+  },
+  {
+    "dataset_index": 367,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "367a10897f4c5a960bb804a4e34ed68a44c2d35b40e7445a8cba6d983dcb1f4a"
+  },
+  {
+    "dataset_index": 368,
+    "subject": "Geometry",
+    "level": 2,
+    "problem_hash": "2847735b0de2d2d4af0d3ba6a56d38133bcd797b156d8e4209707a3db2d99171"
+  },
+  {
+    "dataset_index": 369,
+    "subject": "Prealgebra",
+    "level": 2,
+    "problem_hash": "80914af202b608254c48be4c99589c4e93844dd09dcf265882bd19e95b786e59"
+  },
+  {
+    "dataset_index": 370,
+    "subject": "Precalculus",
+    "level": 1,
+    "problem_hash": "4b7e7bd0c52de76cc95d0b9386ee26986c539d648129fa907b1085040d52f26d"
+  },
+  {
+    "dataset_index": 371,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "038af01bacdc34abeb57c4547e87d9fc36bbd67f6da1b26dce2e42fe275f823d"
+  },
+  {
+    "dataset_index": 372,
+    "subject": "Geometry",
+    "level": 2,
+    "problem_hash": "4646127ed3cc6b3708288fa1339191278416ef515176f545d9bb4df9821e4e2c"
+  },
+  {
+    "dataset_index": 373,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "423c25b862f19f94ad3e941384f6caf84f6e4ece577d3a35f3fc6a92b640e475"
+  },
+  {
+    "dataset_index": 374,
+    "subject": "Algebra",
+    "level": 1,
+    "problem_hash": "6abcb722fa7d3a47e31cf95fcdc048ebf50638d16be99faaa2f7e0c98fb26b19"
+  },
+  {
+    "dataset_index": 375,
+    "subject": "Number Theory",
+    "level": 5,
+    "problem_hash": "0611ea55a3e1d79e14df6f277177873fdfd9ac26261bc6c6d4dfd384f4d6a342"
+  },
+  {
+    "dataset_index": 376,
+    "subject": "Geometry",
+    "level": 4,
+    "problem_hash": "f66858699866eea4d37cd3eaacce3ade55f5903007a3782c575ae31bb6a78329"
+  },
+  {
+    "dataset_index": 377,
+    "subject": "Number Theory",
+    "level": 3,
+    "problem_hash": "af1eed4e42c64ff14f881fd970e668576112a399f827a2ca3d73345e23146250"
+  },
+  {
+    "dataset_index": 378,
+    "subject": "Prealgebra",
+    "level": 3,
+    "problem_hash": "a3901e911a7c7474585727af79d16a2d7e5077bf3b3c37f0fdb6a4f906214689"
+  },
+  {
+    "dataset_index": 379,
+    "subject": "Prealgebra",
+    "level": 4,
+    "problem_hash": "0c777514679f6de20aca3ab23d2c5b3d9a6d527097477115772214157b3cdd01"
+  },
+  {
+    "dataset_index": 380,
+    "subject": "Intermediate Algebra",
+    "level": 4,
+    "problem_hash": "5a12c3c1874e51281ed99e427ba7181feb4ae12c067da2582d7f2414d1fb540c"
+  },
+  {
+    "dataset_index": 381,
+    "subject": "Counting & Probability",
+    "level": 5,
+    "problem_hash": "4d099621bbb0991aa29aeaf9e16272bb20c32a4c774ff20d9b4d334df7f3c7c4"
+  },
+  {
+    "dataset_index": 382,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "c4858d68fd7917afbd930ad04a02601867388e3d03c2ee964af4e9d1920e7686"
+  },
+  {
+    "dataset_index": 383,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "ddaed373059e8e6abe1ec74c72092893bf0420f811935f1b275446af6f811754"
+  },
+  {
+    "dataset_index": 384,
+    "subject": "Prealgebra",
+    "level": 2,
+    "problem_hash": "70a71e501bd2c3c53cee460c47af91ca09878ba73ab14ec3760042100393acd5"
+  },
+  {
+    "dataset_index": 385,
+    "subject": "Prealgebra",
+    "level": 5,
+    "problem_hash": "db30ac5c468dbe93a74324ad5100c7e6620ad302090ffbe55bda0ee97bb7ab81"
+  },
+  {
+    "dataset_index": 386,
+    "subject": "Algebra",
+    "level": 3,
+    "problem_hash": "12a534767a1cc175e32c88655d7d7043f1a7d137eaf870052b4bc488e3423ae9"
+  },
+  {
+    "dataset_index": 387,
+    "subject": "Algebra",
+    "level": 1,
+    "problem_hash": "b4b892db5e96b7ede4ffa91bf066cfdfa9b6266e70677943418d0ccbf45796a0"
+  },
+  {
+    "dataset_index": 388,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "17aceadcbd6938195c29b0fa5dc92374bfd4abb72b0fbf51fa9edc96c1a3d42b"
+  },
+  {
+    "dataset_index": 389,
+    "subject": "Geometry",
+    "level": 3,
+    "problem_hash": "4c097f5ccae4da9d72eec27bdf3b427b9ac598ea99214e6a4ce80e34f1530e73"
+  },
+  {
+    "dataset_index": 390,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "09561679d43d311b5e39ce8e4d717f6e39e4fdb6838446d01cb936e6dbbafef5"
+  },
+  {
+    "dataset_index": 391,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "5ddabb097830b933fa4d471facc48f6a5e607aad0637979e6c6ef37258dcd6e4"
+  },
+  {
+    "dataset_index": 392,
+    "subject": "Precalculus",
+    "level": 5,
+    "problem_hash": "a325781db6df73670a2cd7913978c81482284ab7fa1a147bde216e6feec09212"
+  },
+  {
+    "dataset_index": 393,
+    "subject": "Algebra",
+    "level": 3,
+    "problem_hash": "095494c06a6c1a27c88829d8e89dfeda5ae16eba1d054e5dcb564b0dafbb6eb7"
+  },
+  {
+    "dataset_index": 394,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "5315e0284d91d024c64d92f19f81bf082e15097939c6a46df5d946384be24636"
+  },
+  {
+    "dataset_index": 395,
+    "subject": "Algebra",
+    "level": 1,
+    "problem_hash": "fcd5d4a908ec3cad71583438f0a91a0cf42fbf70253b7fc033e7108ddeef2056"
+  },
+  {
+    "dataset_index": 396,
+    "subject": "Prealgebra",
+    "level": 3,
+    "problem_hash": "7def803732ea9e310141f2c21c3a0decbe9e907c3fe9cb48cfa9b81526635a98"
+  },
+  {
+    "dataset_index": 397,
+    "subject": "Prealgebra",
+    "level": 2,
+    "problem_hash": "4ff0d1753fedc9a6104905ce98cf09082da09cb28d1729e7221ba5b329900a9b"
+  },
+  {
+    "dataset_index": 398,
+    "subject": "Prealgebra",
+    "level": 4,
+    "problem_hash": "76e1fe55b92acc19dac9204d083631fc5282c0a68c0ab0bfa2a0d8ec35cbc59d"
+  },
+  {
+    "dataset_index": 399,
+    "subject": "Prealgebra",
+    "level": 2,
+    "problem_hash": "7a08b1e0738c5704881c8dfe8896e7b139501b6cfdf518732dbd2223e15ec152"
+  },
+  {
+    "dataset_index": 400,
+    "subject": "Geometry",
+    "level": 5,
+    "problem_hash": "487ac06b26ba7f5207118902c476c671607aa122cf216253b252e8fa8a340f88"
+  },
+  {
+    "dataset_index": 401,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "ade6080a01031fc6c806d86376668fae841f08fd802d9c8eba96650d1e454039"
+  },
+  {
+    "dataset_index": 402,
+    "subject": "Precalculus",
+    "level": 3,
+    "problem_hash": "16a38a93e85d5959da856b05be8fc9a6d14424d38fe51d6d12e28f674adb8f88"
+  },
+  {
+    "dataset_index": 403,
+    "subject": "Number Theory",
+    "level": 4,
+    "problem_hash": "e6e8153cea25406cac1ddf6a03d3c4cb252f3870381cd21546bf9c3439ece06c"
+  },
+  {
+    "dataset_index": 404,
+    "subject": "Counting & Probability",
+    "level": 1,
+    "problem_hash": "7d06bb27df818a3d7b8ab20d960e7d9e138befd48498876cc63dbf40e3ae879a"
+  },
+  {
+    "dataset_index": 405,
+    "subject": "Prealgebra",
+    "level": 4,
+    "problem_hash": "3ceb591515d47e534c08b5c6fb63d6185b9b96ea7ebad349ce47b729b0818523"
+  },
+  {
+    "dataset_index": 406,
+    "subject": "Number Theory",
+    "level": 1,
+    "problem_hash": "e55d80d5ff2c6e38b31069367050b932b952c253f93cef0cd617c357ec54a3c9"
+  },
+  {
+    "dataset_index": 407,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "61d0065eefe1c962c7e629a28abd06a3cb0f6232723debfebfd370144012564d"
+  },
+  {
+    "dataset_index": 408,
+    "subject": "Precalculus",
+    "level": 5,
+    "problem_hash": "0c5be3e99e4ed359029b91e6b1b23538b6ec24aed4713f53d104b555e8f8dbfb"
+  },
+  {
+    "dataset_index": 409,
+    "subject": "Intermediate Algebra",
+    "level": 4,
+    "problem_hash": "bae9d9888f63fbe8b2e082eda9b49c261562d385e5df869bbbd2e404293564d8"
+  },
+  {
+    "dataset_index": 410,
+    "subject": "Prealgebra",
+    "level": 2,
+    "problem_hash": "92dd3caa043fe0e3c56e3c385128b4c4948634bef4d6c95307bc273f0fab6e0b"
+  },
+  {
+    "dataset_index": 411,
+    "subject": "Prealgebra",
+    "level": 3,
+    "problem_hash": "8d2be94881284848bca211aee297cef703e6b701bd9d986866104fdecdf51c4f"
+  },
+  {
+    "dataset_index": 412,
+    "subject": "Intermediate Algebra",
+    "level": 4,
+    "problem_hash": "5d180ab10dc4e8be6db75b1a2ba0ad7bc9dfe5c1b1365f9ec2ffadc1f5c03ee4"
+  },
+  {
+    "dataset_index": 413,
+    "subject": "Algebra",
+    "level": 2,
+    "problem_hash": "6d6c73a25b8b7c0a8a8527d98aef9618f1bdb2119f00a17a5b8edfd5bf6c0356"
+  },
+  {
+    "dataset_index": 414,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "cc6d6cfdbafe12a6063be37b631f5f4d32577da0644440cf284607e3454c17f9"
+  },
+  {
+    "dataset_index": 415,
+    "subject": "Number Theory",
+    "level": 5,
+    "problem_hash": "09e2ff43a35d614c5aff1fb9a4e819736ff81ddc56d9c658ae25c99d97689c5c"
+  },
+  {
+    "dataset_index": 416,
+    "subject": "Precalculus",
+    "level": 3,
+    "problem_hash": "a63e12a68ca2378b5e0c36df49e9e1f220a294e9bc92bee2bd1ced41104435d4"
+  },
+  {
+    "dataset_index": 417,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "a537be0fc36237648b93a3643db31f09288aa8e99302e2d182a607123679c5a2"
+  },
+  {
+    "dataset_index": 418,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "2ef4da8977123a9786af4493c2f6c2aa3d3409b647aa7116878d4433f2092a0f"
+  },
+  {
+    "dataset_index": 419,
+    "subject": "Precalculus",
+    "level": 4,
+    "problem_hash": "3862f69728c223aa147e3b2a6068a23c8751a8484d90a3781d53bc3b41eb496e"
+  },
+  {
+    "dataset_index": 420,
+    "subject": "Precalculus",
+    "level": 3,
+    "problem_hash": "1256256e6966a05ed33e2f2754ec3167f1ce8c6e930bbdf76dc1a061a03dc468"
+  },
+  {
+    "dataset_index": 421,
+    "subject": "Precalculus",
+    "level": 5,
+    "problem_hash": "99bc837a73cdcb8eb80dd491e4088033eed6e2761e065273e996a847f48f917f"
+  },
+  {
+    "dataset_index": 422,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "cc377002874829ae9f06ac837217bf444e887160eecd9c880aac94206051ae22"
+  },
+  {
+    "dataset_index": 423,
+    "subject": "Number Theory",
+    "level": 5,
+    "problem_hash": "0d3165857333ce46316a381f24577ee25c3ee946fbd4888898f0c5fd321eca5b"
+  },
+  {
+    "dataset_index": 424,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "f103034cc2c31a0353744327098a873b7a5a3f42c40c284e03c5e3b0762197ac"
+  },
+  {
+    "dataset_index": 425,
+    "subject": "Precalculus",
+    "level": 5,
+    "problem_hash": "f921c03fa85fd006f11f155c140e8a8b2f911eec2e13559e8d4ac5459c4bc77a"
+  },
+  {
+    "dataset_index": 426,
+    "subject": "Geometry",
+    "level": 3,
+    "problem_hash": "f2480d47a3ab914d0f37b5f20427fb91bf10a1f0d9dc6b0a748920eb5a8aa2e6"
+  },
+  {
+    "dataset_index": 427,
+    "subject": "Algebra",
+    "level": 2,
+    "problem_hash": "8c8e63458db43c1f4a72cd6febef0d9c1d56ed15330e25727d98187e686bb474"
+  },
+  {
+    "dataset_index": 428,
+    "subject": "Intermediate Algebra",
+    "level": 4,
+    "problem_hash": "e8b7c0fa500679b0b224d56add667ceca628b46193e649ca34ea9413b160d9cd"
+  },
+  {
+    "dataset_index": 429,
+    "subject": "Intermediate Algebra",
+    "level": 3,
+    "problem_hash": "b392719c4b1de53caf28206334f34c963dac1771355c50c3d9770fa7db49affa"
+  },
+  {
+    "dataset_index": 430,
+    "subject": "Prealgebra",
+    "level": 2,
+    "problem_hash": "a70b698d6be60760c34485c09727fe60a0cc4625a92a379de6d4f85820494132"
+  },
+  {
+    "dataset_index": 431,
+    "subject": "Precalculus",
+    "level": 4,
+    "problem_hash": "28c605f32f5d675a01b5c1fb19dba88f05ff80f2015891f7294cec5c2603a1c9"
+  },
+  {
+    "dataset_index": 432,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "972156583c648609439c6f585eb31483f6b3bf7813e2ba1c0814b9cfc21c21a8"
+  },
+  {
+    "dataset_index": 433,
+    "subject": "Number Theory",
+    "level": 2,
+    "problem_hash": "e1e46dd6bd13bba93e070a92b9fcadde4a6405a7a6fc3c66f2c7c454c5f96b67"
+  },
+  {
+    "dataset_index": 434,
+    "subject": "Prealgebra",
+    "level": 5,
+    "problem_hash": "3270e3446704dd27648c0b6c4dedf1c231b4bddb0379e4fee8f5c73a48e84461"
+  },
+  {
+    "dataset_index": 435,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "8a853d1a040dcbbe09468a3fa87d66ceed50501c3da1681a0b59300dc43336cb"
+  },
+  {
+    "dataset_index": 436,
+    "subject": "Counting & Probability",
+    "level": 4,
+    "problem_hash": "6a39227aa76b87f1714889e7304b6258c7065e0a6295b547765d1b14863b343b"
+  },
+  {
+    "dataset_index": 437,
+    "subject": "Algebra",
+    "level": 3,
+    "problem_hash": "7188f556e4c336ed2b3c960da27773d2b58282d73f0e94a9bddc052dbdcaab34"
+  },
+  {
+    "dataset_index": 438,
+    "subject": "Number Theory",
+    "level": 2,
+    "problem_hash": "bf55d0509db7bc6f0a3bf1538b20f75682307dde28733ea869357c75d2f95887"
+  },
+  {
+    "dataset_index": 439,
+    "subject": "Intermediate Algebra",
+    "level": 3,
+    "problem_hash": "76f05a4f0d61bd7e12fd8842b7ddf86647874556df0df474ede781e8c5820809"
+  },
+  {
+    "dataset_index": 440,
+    "subject": "Algebra",
+    "level": 3,
+    "problem_hash": "c2b6903a05e603c4312673932d49315f1f8f777acf05bcc02871b6f5e0239042"
+  },
+  {
+    "dataset_index": 441,
+    "subject": "Prealgebra",
+    "level": 4,
+    "problem_hash": "c629fe0247b91a61c87c9f2ffa426d2a630483e4bc5fe8a0d391c509a8616d16"
+  },
+  {
+    "dataset_index": 442,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "fbeffc623f4b664aac88128349277d3d55697719f9396632fbfad132e4aacfe6"
+  },
+  {
+    "dataset_index": 443,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "83f4c16643c03c35f62d355a38aeea4b340fc2bb0dbb83ebadaa7d3e7b99008f"
+  },
+  {
+    "dataset_index": 444,
+    "subject": "Counting & Probability",
+    "level": 5,
+    "problem_hash": "5274a314442e7c039c04c223eaf0b88dbece25ae50666fde47fc13488b96528c"
+  },
+  {
+    "dataset_index": 445,
+    "subject": "Intermediate Algebra",
+    "level": 4,
+    "problem_hash": "6f42fc9117bacb72c9201c233d6d4a5078569238be5f15f09f3f1f35237f0946"
+  },
+  {
+    "dataset_index": 446,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "6bc60395fa0a6a81a5d948b8bfd3bb1fb931700f76176c98e7b7cc83efac5cb6"
+  },
+  {
+    "dataset_index": 447,
+    "subject": "Prealgebra",
+    "level": 1,
+    "problem_hash": "27e0c7b9bf6ba8c23905684f812e2905d1e2c04bd228ccf15f140123e199ee8c"
+  },
+  {
+    "dataset_index": 448,
+    "subject": "Number Theory",
+    "level": 5,
+    "problem_hash": "0012f0b55fa72c85842bcfb460c7f5bce6b2633d1c73f86c83843ac876823998"
+  },
+  {
+    "dataset_index": 449,
+    "subject": "Algebra",
+    "level": 1,
+    "problem_hash": "d334bd0882a3517138f2bedda30890227a51c7b0bd37c108a7966d204d514b5e"
+  },
+  {
+    "dataset_index": 450,
+    "subject": "Number Theory",
+    "level": 5,
+    "problem_hash": "43699436418eff2f6ea5b5d93be90e83bdedf85cbb9b64c59bba2d0aea063da3"
+  },
+  {
+    "dataset_index": 451,
+    "subject": "Number Theory",
+    "level": 3,
+    "problem_hash": "78ee0035cc80fcdfa77ab0ac9e0ff427a059d4b8bd56148ebfa1cba7a95c7bb3"
+  },
+  {
+    "dataset_index": 452,
+    "subject": "Algebra",
+    "level": 2,
+    "problem_hash": "952221c2cf0a424834d8a81fc0b3217c6c3dfeca9f2b197f1c8e7aa8297d4935"
+  },
+  {
+    "dataset_index": 453,
+    "subject": "Algebra",
+    "level": 2,
+    "problem_hash": "aa07239666c9701140061b6d10f83e3b98b3430524ebd74a44946bb650adad91"
+  },
+  {
+    "dataset_index": 454,
+    "subject": "Precalculus",
+    "level": 5,
+    "problem_hash": "a2f7b1796b3cf689f33d541f44ef725636124d37807fa87824c4bcf528e4abfd"
+  },
+  {
+    "dataset_index": 455,
+    "subject": "Counting & Probability",
+    "level": 2,
+    "problem_hash": "609b8790b1fb842011e030c271b8a786e528c5a77db60e601d92ad84290b6f45"
+  },
+  {
+    "dataset_index": 456,
+    "subject": "Intermediate Algebra",
+    "level": 1,
+    "problem_hash": "7710cea082a1976a872b36d15d22f9fb7cd3b1f97f2872e1d6a59408cba28ae1"
+  },
+  {
+    "dataset_index": 457,
+    "subject": "Number Theory",
+    "level": 1,
+    "problem_hash": "afeeaa87b08aba004050f3cc01aac362db0e5dd49e2c997bc55b0da87b030174"
+  },
+  {
+    "dataset_index": 458,
+    "subject": "Prealgebra",
+    "level": 3,
+    "problem_hash": "f58a7ac022993e086089a0b43a4ffb317b0f84a83726daa928f78c3ed1942580"
+  },
+  {
+    "dataset_index": 459,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "5be923d146ffdc88fd5c9d92209dd9ce5345471702bb4ff6d46c700a26fec3a7"
+  },
+  {
+    "dataset_index": 460,
+    "subject": "Prealgebra",
+    "level": 4,
+    "problem_hash": "fffa9b5c14dd6216879ea19a3185f63809778c2caee093a250962e4f603babe1"
+  },
+  {
+    "dataset_index": 461,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "e611faaa3f9ccd78a431f50aa440732b64439f782570867be11d7435d47bb521"
+  },
+  {
+    "dataset_index": 462,
+    "subject": "Number Theory",
+    "level": 2,
+    "problem_hash": "af1ac2df54dbf64f1c1b7193081e06e158d05f1c5932a0ed8c3200ca87ed5051"
+  },
+  {
+    "dataset_index": 463,
+    "subject": "Algebra",
+    "level": 2,
+    "problem_hash": "3b80c09bcf0feb8702c4f29a3517e73111415243ea539b5e672496ebf51f3c8c"
+  },
+  {
+    "dataset_index": 464,
+    "subject": "Intermediate Algebra",
+    "level": 3,
+    "problem_hash": "99326fb9ab7e7f207cd78c2dff8c530cc6cfea69abf2f8a17766a3b0c096c351"
+  },
+  {
+    "dataset_index": 465,
+    "subject": "Number Theory",
+    "level": 4,
+    "problem_hash": "b07b349a84b45e1bb13ce1f67de46b91d99375f1e977fa932108776a2eebf19e"
+  },
+  {
+    "dataset_index": 466,
+    "subject": "Precalculus",
+    "level": 5,
+    "problem_hash": "09edff48e8234e107b40c16d4e554fdc0e45b51ec5651f2617e4a68b392f4481"
+  },
+  {
+    "dataset_index": 467,
+    "subject": "Prealgebra",
+    "level": 2,
+    "problem_hash": "6d635ac235febbf73bf0c9c6fdc5fe19324a9db116ebbe5f6076c95eb6a723d7"
+  },
+  {
+    "dataset_index": 468,
+    "subject": "Algebra",
+    "level": 4,
+    "problem_hash": "de53157cece3ac24c3688e1070350ee4b066b2ab29824ef99384f0c6d47bd77c"
+  },
+  {
+    "dataset_index": 469,
+    "subject": "Algebra",
+    "level": 3,
+    "problem_hash": "e541334b89acfd7fec74300507d20e7c507036c87c97824629ad5850859e85ce"
+  },
+  {
+    "dataset_index": 470,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "2e887bd98b7302d7a00c0cb1523f8fcb4aca9d095441fd08d21fc7f6c969a0ed"
+  },
+  {
+    "dataset_index": 471,
+    "subject": "Prealgebra",
+    "level": 3,
+    "problem_hash": "ef20de1bf017cff76b1a4c3fc5b31ac03fbd1333daa4a66abd976669f01d8f80"
+  },
+  {
+    "dataset_index": 472,
+    "subject": "Algebra",
+    "level": 1,
+    "problem_hash": "30abe329a39be45c24beaa43ed22256d03795475df31d232a83b97cada73eaad"
+  },
+  {
+    "dataset_index": 473,
+    "subject": "Prealgebra",
+    "level": 5,
+    "problem_hash": "1f2717731cfc19e33c66f1b6b478c1bdc6738b9aa0f3cd9430d9721257ea740e"
+  },
+  {
+    "dataset_index": 474,
+    "subject": "Intermediate Algebra",
+    "level": 1,
+    "problem_hash": "df043f36caaeb1d4742fc64fca7fa87bc4693d7647a50737e3d136a53bc946ef"
+  },
+  {
+    "dataset_index": 475,
+    "subject": "Counting & Probability",
+    "level": 5,
+    "problem_hash": "bd2cd002690df9018a51c1082a4745cdc829c0dcc39cea8b7c39140d7afc6ab0"
+  },
+  {
+    "dataset_index": 476,
+    "subject": "Prealgebra",
+    "level": 2,
+    "problem_hash": "c73b46b4b0245763b835e69b7d96b0219f14a45c837863fdc76f093d1cd4b958"
+  },
+  {
+    "dataset_index": 477,
+    "subject": "Number Theory",
+    "level": 3,
+    "problem_hash": "d6dac9313fbce000bf15c310f7e1c0aa5231b3ce3c184bf3b0fc7efb2b698d10"
+  },
+  {
+    "dataset_index": 478,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "7451eef21836d13c3b38c40a8b738cea56cf3b56fc63b5bd8b829eabf2567f86"
+  },
+  {
+    "dataset_index": 479,
+    "subject": "Number Theory",
+    "level": 5,
+    "problem_hash": "717f3c5167984388ed4eb501deae4e4abd851a9118f030d0cb9f907b4b0fc3df"
+  },
+  {
+    "dataset_index": 480,
+    "subject": "Precalculus",
+    "level": 2,
+    "problem_hash": "392674055ec9068a372d1a960b8e00edc7f38fa9c3e17fd117915e6b96681daa"
+  },
+  {
+    "dataset_index": 481,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "065d745f8a7923c11bde548e778890f845b70ffdc2e41204ae42eaa920e35c62"
+  },
+  {
+    "dataset_index": 482,
+    "subject": "Number Theory",
+    "level": 5,
+    "problem_hash": "928d521e9513324875bfbd27ceb5945e49850b9c0e7b76aea86b9c6cdea6647d"
+  },
+  {
+    "dataset_index": 483,
+    "subject": "Precalculus",
+    "level": 3,
+    "problem_hash": "5558a126ad74cbe66371013639a972b863a34a783c6c45360f94b01d15e5c733"
+  },
+  {
+    "dataset_index": 484,
+    "subject": "Intermediate Algebra",
+    "level": 3,
+    "problem_hash": "2594773f4452694e038fd8410e0a24d0ffb2dd5cb97f000d42d16129ddc73c39"
+  },
+  {
+    "dataset_index": 485,
+    "subject": "Counting & Probability",
+    "level": 2,
+    "problem_hash": "18dd1ec502ffc6c2f157664b080f2fcede463b30eba5535e62c1fa0ff2f57c7b"
+  },
+  {
+    "dataset_index": 486,
+    "subject": "Geometry",
+    "level": 3,
+    "problem_hash": "52ccceb28a82a2403e70e0a76014a71372e26ad88f4ffcc1e6dbab9a5b9ae0c2"
+  },
+  {
+    "dataset_index": 487,
+    "subject": "Number Theory",
+    "level": 1,
+    "problem_hash": "3b6d411a779ed431a14f81ec8dbb480feb553be3fd841d4cb518411f1d36213f"
+  },
+  {
+    "dataset_index": 488,
+    "subject": "Prealgebra",
+    "level": 5,
+    "problem_hash": "d7d8d83e1df10156708a1e677e545d7a799115afcc8d7d014e7605ba6619060c"
+  },
+  {
+    "dataset_index": 489,
+    "subject": "Intermediate Algebra",
+    "level": 3,
+    "problem_hash": "5f2a86dba8380bd1fdb1c76bb9c8af7bb7178fc7fc1ad48df48c961003d8efe6"
+  },
+  {
+    "dataset_index": 490,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "6e13b38cff8089d897bb2ae6aa2f1ada8e8a89709cbe04a37d4d645099a0dc41"
+  },
+  {
+    "dataset_index": 491,
+    "subject": "Prealgebra",
+    "level": 5,
+    "problem_hash": "0188962b26ed7c2333a65f9e0a423cfc67d9cb6325f9a32d8d7fe4420fbe9602"
+  },
+  {
+    "dataset_index": 492,
+    "subject": "Precalculus",
+    "level": 3,
+    "problem_hash": "d16979e3ee0d42b31dbf16042e592edcb5f8f67a29dd3266934b5b482be28a5c"
+  },
+  {
+    "dataset_index": 493,
+    "subject": "Algebra",
+    "level": 5,
+    "problem_hash": "937aad823ac39e70a6250ac605069d95351402b9463a8c3d53910cfdb96657be"
+  },
+  {
+    "dataset_index": 494,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "63d180eb2fc7d3ffc62556f3ee828f215e9997b7f71ed5ebc214e6073e8de0eb"
+  },
+  {
+    "dataset_index": 495,
+    "subject": "Intermediate Algebra",
+    "level": 4,
+    "problem_hash": "fa83d6b9781cbf1ac6886f8d51c0a3e72507abcae27fbbc54f4046ee422bae8c"
+  },
+  {
+    "dataset_index": 496,
+    "subject": "Intermediate Algebra",
+    "level": 3,
+    "problem_hash": "7e9de9b4579a0a45e3fbd4bedeba8729115ac3c11d504c60b16ed29fb81cebde"
+  },
+  {
+    "dataset_index": 497,
+    "subject": "Geometry",
+    "level": 5,
+    "problem_hash": "64a07eaef6416eec85a8ef31b481d2fc3bf4317e62cce5b7f823c298d0b78177"
+  },
+  {
+    "dataset_index": 498,
+    "subject": "Intermediate Algebra",
+    "level": 5,
+    "problem_hash": "287174e1795b4df602d0bf6be3db4766b1b96a6619e5431cd879515e348a259e"
+  },
+  {
+    "dataset_index": 499,
+    "subject": "Geometry",
+    "level": 4,
+    "problem_hash": "78489ee1121e13d8d5475b9a78c48c537ecb196913d4b25b067fb57debb318d4"
+  }
+]
