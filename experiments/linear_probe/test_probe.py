@@ -9,7 +9,7 @@ from types import SimpleNamespace
 
 from .common import (ROOT, FEATURE, digest, seal, prepare, validate_data, project_credits,
     parse_credits, decomp_messages, original_definitions, output_path, problem_hash, allocate_words)
-from .capture import generate, step_positions
+from .capture import generate, step_positions, step_spans
 from .learning import fit_probe, predict, validate_capture, feature_rows
 from .cli import checkpoint, capture_signature, main
 
@@ -101,6 +101,33 @@ class ContractTests(unittest.TestCase):
 
 
 class CaptureTests(unittest.TestCase):
+    def test_markdown_steps_keep_hint_and_original_token_span(self):
+        text = '## Step 1: First question\nHint: First hint.\n\n## Step 2: Second question\nHint: Second hint.'
+        steps, spans = step_spans(text)
+        self.assertEqual(steps, ['1. First question\nHint: First hint.', '2. Second question\nHint: Second hint.'])
+        self.assertEqual([text[start:end] for start, end in spans], [step[3:] for step in steps])
+        prefixes = [text[:i] for i in range(1, len(text) + 1)]
+        self.assertEqual(step_positions(text, prefixes), (steps, [end - 1 for _, end in spans]))
+
+    def test_legacy_final_list_retains_precedence_over_markdown_preamble(self):
+        text = '## Step 1: Draft\nThe final answer is:\n1. First\nHint: A\n2. Second\nHint: B'
+        self.assertEqual(step_spans(text)[0], ['1. First\nHint: A', '2. Second\nHint: B'])
+
+    def test_malformed_decompositions_are_rejected(self):
+        def markdown(numbers):
+            return '\n\n'.join(f'## Step {i}: Question\nHint: Hint text.' for i in numbers)
+
+        for text in (
+            markdown([1]), markdown([1, 1]), markdown([2, 1]), markdown([1, 3]),
+            markdown(range(1, 7)), markdown([1, 2]) + '\n## Step 3:',
+            markdown([1]) + '\n## Step 2: No hint',
+            markdown([1]) + '\n## Step 2: Empty hint\nHint: ',
+            markdown([1]) + '\n2. Mixed', '1. A\n1. B', '2. A\n1. B', '1. A\n2. B\n3.',
+            '\n'.join(f'{i}. Question' for i in range(1, 8)),
+        ):
+            with self.subTest(text=text), self.assertRaises(ValueError):
+                step_spans(text)
+
     def fake(self, stop=257):
         import torch
         text='1. A\nHint: first\n\n2. B\nHint: second'
