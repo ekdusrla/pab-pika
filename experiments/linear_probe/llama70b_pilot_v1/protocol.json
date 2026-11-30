@@ -1,0 +1,20 @@
+{
+  "planner": "meta-llama/Llama-3.3-70B-Instruct",
+  "paper_revision": null,
+  "local_awq": ["casperhansen/llama-3.3-70b-instruct-awq", "64d255621f40b42adaf6d1f32a47e1d4534c0f14"],
+  "hub": "/data/dada0228/huggingface/hub",
+  "envs": "/data/dada0228/conda_envs",
+  "dataset_revision": "21a5633873b6a120296cce3e2df9d5550074f4a3",
+  "eval_suffixes": ["counting_and_probability/train/407", "precalculus/train/352", "intermediate_algebra/train/765", "algebra/train/1144", "prealgebra/train/584"],
+  "seed": 42,
+  "hidden_size": 8192,
+  "layers": 80,
+  "selection_max_layer": 32,
+  "capture_max_tokens": 1024,
+  "teacher": {"tp": 8, "context": 8192, "max_tokens": 2048},
+  "solver": {"model": "Qwen/QwQ-32B", "revision": "976055f8c83f394f35dbd3ab09a285a984907bd0", "tp": 4, "context": 12288, "max_tokens": 8192},
+  "temperature": 0.1,
+  "top_p": 0.9,
+  "dtype": "float16",
+  "gpu_memory_utilization": 0.85
+}
