@@ -29,12 +29,15 @@ sbatch --export=ALL,STAGE=v2 $S/plan.sbatch    # 4. MATH-500 planning (PaB + pro
 sbatch --export=ALL,STAGE=v2 $S/plan_merge.sbatch
 sbatch --export=ALL,STAGE=v3,DATASET=math500 $S/plan.sbatch   #    joint (MATH-500)
 sbatch --export=ALL,STAGE=v3,DATASET=travel  $S/plan.sbatch   #    TravelPlanner: PaB + probe + joint
+sbatch --export=ALL,STAGE=v3,DATASET=instruction $S/plan.sbatch   # NaturalInstructions: PaB + probe + joint
 #    (각각 끝나면 같은 STAGE/DATASET으로 plan_merge.sbatch)
 sbatch --export=ALL,DATASET=math,RUN=probe $S/reason_qwq.sbatch   # 5. QwQ 추론 (RUN=vanilla|pab|probe|joint)
+#    DATASET=math|travelplanner|instruction  (instruction은 RUN=vanilla|pab|probe)
 ```
 
-- 1~4단계를 건너뛰려면 `PLAN_DIR=experiments/probe_budget/plans/math500`으로 커밋된 MATH-500 plan을 쓸 수 있습니다. probe도 `probe_artifacts/`에 커밋돼 있습니다.
-- 5단계 결과는 `results/`에 생깁니다. MATH-500 요약표는 `python experiments/probe_budget/analyze_v2.py`로 만듭니다(compute node에서 실행).
+- 1~4단계를 건너뛰려면 `PLAN_DIR=experiments/probe_budget/plans/<math500|travelplanner|instruction>`으로 커밋된 plan을 쓸 수 있습니다. probe도 `probe_artifacts/`에 커밋돼 있습니다.
+- 5단계 결과는 `results/`에 생깁니다. 요약표는 `python experiments/probe_budget/analyze_v2.py`(MATH-500), `python experiments/probe_budget/analyze_tp_ni.py`(TravelPlanner·NaturalInstructions)로 만듭니다(compute node에서 실행).
+- `sbatch`는 제출한 셸의 PATH를 그대로 씁니다. 그 PATH에 conda가 없으면 `export CONDA_BASE=~/anaconda3`처럼 지정하고 제출하세요.
 - TravelPlanner 평가에는 공식 sandbox DB가 `dataset/TravelPlanner/database/`에 있어야 합니다(gitignore 대상이라 따로 받습니다).
 - 환경: planning/probe는 torch + transformers + scikit-learn + datasets env, QwQ 서버는 vLLM 0.5.4 env를 따로 썼습니다.
 
@@ -48,9 +51,10 @@ sbatch --export=ALL,DATASET=math,RUN=probe $S/reason_qwq.sbatch   # 5. QwQ 추�
 | `train_probe_mlp.py` | Ridge/MLP × 특징 F1~F4, 문제 단위 GroupKFold-5, 내부 분할로 layer·α 선택 |
 | `probe_inference_v2.py` | 저장된 probe로 단계별 난이도 예측 |
 | `plan_math500.py` | MATH-500 planning: call 1 → probe, call 2 (PaB) → `plan_v2_{pab,probe}.json` |
-| `plan_v3.py` | joint 단일 호출(MATH-500), TravelPlanner의 PaB/probe/joint planning |
+| `plan_v3.py` | joint 단일 호출(MATH-500), TravelPlanner·NaturalInstructions의 PaB/probe/joint planning |
 | `export_labels.py` | `.pt`에서 라벨과 CV 분할만 뽑아 `data_v2/labels/`에 저장 |
-| `analyze_v2.py` | 정확도, 입출력 토큰, FLOPs 추정, 지연 시간 요약 |
+| `analyze_v2.py` | 정확도, 입출력 토큰, FLOPs 추정, 지연 시간 요약 (MATH-500) |
+| `analyze_tp_ni.py` | 같은 지표를 TravelPlanner·NaturalInstructions에서 집계, 짝지은 비교(sign test) → `tp_ni_summary.json` |
 | `smoke_report.py`, `smoke_v3_cpu.py` | 소규모 점검 |
 
 ## Probe
@@ -81,7 +85,43 @@ sbatch --export=ALL,DATASET=math,RUN=probe $S/reason_qwq.sbatch   # 5. QwQ 추�
 - PaB와 probe의 정확도는 같습니다. 한쪽만 맞힌 문제가 14:14로 갈립니다.
 - probe는 planning 토큰과 시간을 약 절반으로 줄였습니다. 다만 추론 시간이 조금 늘어 전체 시간은 PaB와 비슷합니다.
 - FLOPs는 2NT + L·d_attn·T²로 추정한 값입니다(측정값이 아닙니다).
-- joint(MATH-500)는 정확도 86.2%로 끝났습니다. 결과 파일은 `math500_results/`에 있고, 위 표에는 아직 넣지 않았습니다. TravelPlanner 결과도 아직 추가하지 않았습니다.
+- joint(MATH-500)는 정확도 86.2%로 끝났습니다. 결과 파일은 `math500_results/`에 있고, 위 표에는 넣지 않았습니다.
+
+## TravelPlanner · NaturalInstructions 결과 (QwQ-32B, 문제당 평균, 1회 실행)
+
+MATH로 학습한 probe를 **다시 학습하지 않고** 그대로 썼습니다. planning·예산 분배 설정은 MATH와 같습니다(polynomial decay). 표는 `analyze_tp_ni.py` 출력입니다.
+
+**TravelPlanner (validation 180문제, 주 지표: hard-constraint 통과율 = P-and-B 논문 지표)**
+
+| | vanilla | PaB | probe |
+|---|---|---|---|
+| hard 통과율 (%) | 33.9 | **40.6** | 35.0 |
+| commonsense / 최종 통과율 (%) | 6.1 / 4.4 | 8.9 / 6.1 | **11.1** / 6.1 |
+| planning 입력 / 출력 토큰 | – | 1460 / 614 | 730 / 312 |
+| 추론 입력 / 출력 토큰 | 7452 / 3388 | 7905 / 2490 | 7906 / 2388 |
+| planning TFLOPs | – | 31.4 | 15.8 |
+| 전체 TFLOPs | 735.2 | 735.1 | 712.2 |
+| planning 시간 (s) | – | 19.00 | 9.76 |
+
+- PaB와 probe를 문제별로 짝지으면 PaB만 통과 23, probe만 통과 13입니다(sign test p = 0.13). 차이는 easy(61.7 vs 53.3)와 hard(23.3 vs 15.0)에서 나고 medium은 같습니다(36.7).
+- 추론 시간은 비교에 쓰지 마세요. 동시 요청 32개의 대기 시간이 섞여 있고, PaB는 엔진이 멈춘 실행과 다시 돌린 실행의 결과가 섞여 있습니다.
+
+**NaturalInstructions (500문제, 주 지표: ROUGE-L, 0~100)**
+
+| | vanilla | PaB | probe |
+|---|---|---|---|
+| ROUGE-L | 38.86 | 41.78 | **43.04** |
+| 완전 일치 / 0점 문제 수 | 175 / 280 | 185 / 260 | 188 / 254 |
+| planning 입력 / 출력 토큰 | – | 1669 / 484 | 879 / 228 |
+| 추론 입력 / 출력 토큰 | 343 / 2170 | 685 / 1218 | 685 / 1150 |
+| planning TFLOPs | – | 32.7 | 16.8 |
+| 전체 TFLOPs | 164.6 | 156.3 | 136.0 |
+| planning 시간 (s) | – | 14.90 | 7.11 |
+| 추론 시간 (s) | 223.9 | 112.1 | 116.1 |
+
+- PaB와 probe를 문제별로 짝지으면 probe가 나은 문제 32, PaB가 나은 문제 28입니다(p = 0.70).
+- vanilla 출력 202개는 `<think>` 태그를 5번 이상 반복합니다(PaB 5개, probe 3개). 이 202개의 ROUGE-L 평균(42.2)은 나머지보다 높아서 점수를 깎는 원인은 아닙니다. 다만 출력 토큰은 늘립니다.
+- 원 논문(QwQ-32B, 5회 평균)은 vanilla 43.16, P&B polynomial 44.66입니다. 이 저장소는 원 저장소의 ROUGE-L 계산과 출력 형식(`\boxed{}`)을 그대로 쓰는데도 값이 2~4점 낮습니다. 원인은 확인하지 않았습니다.
 
 ## 공유 데이터
 
@@ -96,6 +136,11 @@ hidden state(`data_v2/gen/problems/*.pt`, 약 4.5GB)는 올리지 않았습니�
 | `data_v2/math500_plan/records*.jsonl` | MATH-500 planning 기록 (PaB call 1/2, probe). `records.jsonl`의 27문제와 shard 0~3의 473문제를 합하면 500문제입니다. |
 | `data_v2/joint_math500/records_shard*.jsonl` | joint planning 기록, 500문제 |
 | `math500_results/` | QwQ 추론 결과: vanilla, PaB, probe (v2), joint (v3), 요약 `summary_v2.json` |
+| `data_v2/travel_plan/`, `data_v2/instruction_plan/` | TravelPlanner(180)·NaturalInstructions(500) planning 기록: call 1, PaB call 2 시도, probe 예측, planning 시간. joint ablation 필드는 뺐습니다(그래서 이 기록으로 `--merge`를 다시 돌릴 수는 없습니다). |
+| `plans/travelplanner/`, `plans/instruction/` | 추론에 쓴 `plan_v3_{pab,probe}.json` |
+| `travelplanner_results/` | vanilla/PaB/probe의 `run_inf` 결과와 `*_posteval.json`(점수) |
+| `instruction_results/` | vanilla/PaB/probe의 `run_inf` 결과. 점수를 진행 파일의 ROUGE-L 실수값으로 다시 채운 파일입니다(헤더 `score_note` 참고). |
+| `tp_ni_summary.json` | `analyze_tp_ni.py` 출력 |
 
 - `labels/`는 `export_labels.py`가 `.pt` 파일에서 뽑은 것입니다. fold는 `train_probe_mlp.py`와 같은 방식으로 다시 만들었습니다. 그 fold로 baseline을 다시 계산하면 `probe_report/baselines.json`과 같은 값이 나옵니다.
 - 모델 revision (Hugging Face commit, 토크나이저 포함 모든 파일 공통):
@@ -110,4 +155,5 @@ hidden state(`data_v2/gen/problems/*.pt`, 약 4.5GB)는 올리지 않았습니�
   - `pab_score`: 저장소의 `eval_score`
   - `final_pass`: 표준 TravelPlanner 기준
 - TravelPlanner에서 plan을 JSON으로 바꾸는 parser는 원 논문의 GPT-4가 아니라 QwQ입니다.
-- vLLM 0.5.4 TP=4에서 엔진이 멈추는 경우가 한 번 있었습니다. `reason_qwq.sbatch`의 watchdog이 이를 감지하면 job을 실패로 끝냅니다. 같은 명령으로 다시 제출하면 끝난 문제는 건너뜁니다.
+- vLLM 0.5.4 TP=4에서 엔진이 멈추는 일이 여러 번 있었습니다(ariel-v6/v7/v12, KV cache가 차지 않은 상태에서도). `reason_qwq.sbatch`의 watchdog이 이를 감지하면 job 안에서 vLLM을 다시 띄우고 진행 파일에서 이어서 돌립니다(기본 최대 6번, `MAX_RESTARTS`). 이때 실패로 기록된 요청은 지우고 다시 돌립니다. TravelPlanner post-eval 도중에 멈추면 job이 실패하므로 다시 제출하세요.
+- NaturalInstructions 실행 당시 로컬 `run_inf`는 점수를 `bool()`로 저장했습니다(ROUGE > 0 여부). 저장소의 `run_inf`는 실수값을 그대로 저장하므로 다시 돌리면 이 문제는 없습니다.

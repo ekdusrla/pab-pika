@@ -45,7 +45,9 @@ class InstructionDatasetLoader(BaseDatasetLoader):
         self.logger = logger
 
         if self.config.get("decomposed", False):
-            with open("dataset/NaturalInstruction-Sampled-500/decomposed_questions.json", "r", encoding="utf-8") as f:
+            # --data-path (run_inf) selects a plan json (e.g. plan_v3_probe.json), as for MATH/TravelPlanner
+            data_path = self.config.get("data_path", "dataset/NaturalInstruction-Sampled-500/decomposed_questions.json")
+            with open(data_path, "r", encoding="utf-8") as f:
                 decomposed = json.load(f)
         else:
             with open("dataset/NaturalInstruction-Sampled-500/sampled_500_natural_instruction.json", "r", encoding="utf-8") as f:

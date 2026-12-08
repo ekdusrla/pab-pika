@@ -10,5 +10,9 @@ set -euo pipefail
 export LLAMA_PATH QWQ_PATH PYTHONUNBUFFERED=1
 # node-local /tmp filled up on ariel-v8 once: set SCRATCH_TMP to a shared dir to redirect TMPDIR
 if [ -n "${SCRATCH_TMP:-}" ]; then export TMPDIR=$SCRATCH_TMP/${SLURM_JOB_ID:-local}; mkdir -p "$TMPDIR"; fi
-source "$(conda info --base)/etc/profile.d/conda.sh"
+# sbatch copies the submitting shell's PATH, which may not contain conda (jobs then die with
+# "conda: command not found"): export CONDA_BASE (e.g. ~/anaconda3) before sbatch in that case.
+: "${CONDA_BASE:=$(conda info --base 2>/dev/null || true)}"
+[ -n "$CONDA_BASE" ] || { echo "conda not on PATH: export CONDA_BASE=/path/to/anaconda3"; exit 1; }
+source "$CONDA_BASE/etc/profile.d/conda.sh"
 echo "job=${SLURM_JOB_ID:-} node=$(hostname) start=$(date -Is)"

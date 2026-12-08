@@ -2,6 +2,10 @@
 """Planning (LLaMA-3.1-8B-Instruct, HF fp16, 1 GPU, sequential) for
   --dataset math500 : JOINT only (call1/call2 records already exist in data_v2/math500_plan)
   --dataset travel  : call1 marker + probe + PaB call2 + JOINT, on TravelPlanner validation (180)
+  --dataset instruction : same as travel, on NaturalInstruction-Sampled-500 (official sample file;
+                      ids = row index of sampled_500_natural_instruction.json, the file the official
+                      loader reads when not decomposed). Official domain "task completions",
+                      PaB call2 benchmarks "None" (as in official break_down_question.py).
 
 JOINT (ablation, 1 LLaMA call): the official break_down prompt (domain formatted as in the
 official script) + an instruction to output "Level: k, Credit: c" after each hint
@@ -38,7 +42,10 @@ CFG = {
     'math500': dict(domain='math', out=HERE / 'data_v2' / 'joint_math500', ds_dir=HERE.parents[1] / 'dataset' / 'MATH-500'),
     'travel': dict(domain='travel planning', out=HERE / 'data_v2' / 'travel_plan',
                    ds_dir=HERE.parents[1] / 'dataset' / 'TravelPlanner'),
+    'instruction': dict(domain='task completions', out=HERE / 'data_v2' / 'instruction_plan',
+                        ds_dir=HERE.parents[1] / 'dataset' / 'NaturalInstruction-Sampled-500'),
 }
+FULL = {'travel', 'instruction'}   # datasets planned with call1 + probe + PaB call2 + joint
 
 # ---- JOINT prompt: official break_down + credit lines (example gets credit lines too) ----
 JOINT_ADDENDUM = (
@@ -177,6 +184,11 @@ def load_items(dataset):
         ds = load_dataset('HuggingFaceH4/MATH-500')['test']
         return [dict(problem=x['problem'], level=x['level'], solution=x['solution'], answer=x['answer'],
                      reference='') for x in ds]
+    if dataset == 'instruction':
+        p = CFG['instruction']['ds_dir'] / 'sampled_500_natural_instruction.json'
+        ds = json.loads(p.read_text(encoding='utf-8'))['stats']
+        return [dict(problem=x['query'], level=int(x['level']), solution=x.get('solution', ''),
+                     answer=x['answer'], reference='') for x in ds]
     ds = load_dataset('osunlp/TravelPlanner', 'validation')['validation']
     return [dict(problem=x['query'], level=TP_LEVEL[x['level']], solution='', answer='',
                  reference=x['reference_information']) for x in ds]
@@ -202,7 +214,7 @@ def main():
         write_outputs(args.dataset, items, done, cfg['ds_dir']); return
 
     prompts = load_official_prompts()
-    travel = args.dataset == 'travel'
+    travel = args.dataset in FULL   # (name kept: "full pipeline", travel or instruction)
     if travel:
         probe, meta = load_probe(); L = probe['layer']
         bench = 'None'
@@ -270,7 +282,7 @@ def write_outputs(dataset, items, done, ds_dir):
         tmp.rename(ds_dir / f'{name}.json')
         print('wrote', ds_dir / f'{name}.json')
     write('plan_v3_joint', lambda r: (r['joint']['steps'], r['joint']['credits']))
-    if dataset == 'travel':
+    if dataset in FULL:
         write('plan_v3_pab', lambda r: (r['steps'], r['credits']))
         write('plan_v3_probe', lambda r: (r['steps'], r['probe']['difficulties']))
     print('flag counts:', dict(Counter(f.split(':')[0] for r in done.values() for f in r['flags'])))

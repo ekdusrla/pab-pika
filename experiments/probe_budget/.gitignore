@@ -3,4 +3,5 @@
 data_v2/gen/problems/
 data_v2/gen_smoke/
 data_v2/joint_math500/smoke/
-data_v2/travel_plan/
+data_v2/travel_plan/smoke/
+data_v2/instruction_plan/smoke/

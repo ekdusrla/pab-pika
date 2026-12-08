@@ -13,6 +13,7 @@
 #   STAGE=v2                  MATH-500: call1 (marker) -> probe, + PaB call2   (plan_math500.py)
 #   STAGE=v3 DATASET=math500  MATH-500: joint single call                     (plan_v3.py)
 #   STAGE=v3 DATASET=travel   TravelPlanner: call1 -> probe, PaB call2, joint (plan_v3.py)
+#   STAGE=v3 DATASET=instruction  NaturalInstructions: same as travel        (plan_v3.py)
 # then: sbatch --export=ALL,STAGE=...,DATASET=... experiments/probe_budget/slurm/plan_merge.sbatch
 # SMOKE=N (v3 only): N items per shard into data_v2/<out>/smoke/
 source experiments/probe_budget/slurm/env.sh
@@ -21,7 +22,7 @@ cd experiments/probe_budget
 nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv
 case "${STAGE:?STAGE=v2|v3}" in
   v2) python -u plan_math500.py --shard-id $SLURM_ARRAY_TASK_ID --num-shards 4 ;;
-  v3) python -u plan_v3.py --dataset "${DATASET:?DATASET=math500|travel}" \
+  v3) python -u plan_v3.py --dataset "${DATASET:?DATASET=math500|travel|instruction}" \
           --shard-id $SLURM_ARRAY_TASK_ID --num-shards 4 --smoke "${SMOKE:-0}" ;;
   *) echo "unknown STAGE=$STAGE"; exit 1 ;;
 esac
